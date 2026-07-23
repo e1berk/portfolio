@@ -1,6 +1,6 @@
 import streamlit as st
 
-# Sayfa Ayarları
+# Page Configuration
 st.set_page_config(
     page_title="Ege Berk Çınar | Portfolio",
     page_icon="🚀",
@@ -8,21 +8,87 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# --- CUSTOM CSS (Göz Yormayan Modern Tema) ---
+# --- CUSTOM CSS (Contrast & Dark/Light Mode Fixes) ---
 st.markdown("""
     <style>
-    /* Main Background & Fonts */
-    .main { background-color: #fafafa; }
-    h1, h2, h3 { color: #111827; font-family: 'Inter', sans-serif; font-weight: 700; }
-    p, li { color: #374151; font-size: 1.02rem; line-height: 1.6; }
+    /* Force consistent background and text colors */
+    .stApp {
+        background-color: #0d1117 !important;
+        color: #e6edf3 !important;
+    }
     
-    /* Custom Badge Styling */
-    .badge-primary { background-color: #ebf5ff; color: #1e40af; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; }
-    .badge-success { background-color: #f0fdf4; color: #166534; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; }
-    .badge-warning { background-color: #fffbeb; color: #92400e; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; }
+    /* Main Headings */
+    h1, h2, h3, h4, h5, h6 {
+        color: #ffffff !important;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-weight: 700;
+    }
+    
+    /* Paragraphs and Text */
+    p, li, span, div, label {
+        color: #c9d1d9 !important;
+        font-size: 1.02rem;
+        line-height: 1.6;
+    }
+
+    /* Sidebar Styling */
+    section[data-testid="stSidebar"] {
+        background-color: #161b22 !important;
+        border-right: 1px solid #30363d !important;
+    }
+    section[data-testid="stSidebar"] * {
+        color: #e6edf3 !important;
+    }
+
+    /* Metric Cards Styling */
+    [data-testid="stMetric"] {
+        background-color: #161b22 !important;
+        border: 1px solid #30363d !important;
+        padding: 1rem !important;
+        border-radius: 8px !important;
+    }
+    [data-testid="stMetricLabel"] {
+        color: #8b949e !important;
+        font-size: 0.9rem !important;
+    }
+    [data-testid="stMetricValue"] {
+        color: #58a6ff !important;
+        font-size: 1.6rem !important;
+        font-weight: bold !important;
+    }
+    [data-testid="stMetricDelta"] {
+        color: #3fb950 !important;
+        font-size: 0.85rem !important;
+    }
+
+    /* Expander Fixes */
+    .streamlit-expanderHeader {
+        background-color: #161b22 !important;
+        color: #ffffff !important;
+        border-radius: 6px !important;
+    }
+    .streamlit-expanderContent {
+        background-color: #0d1117 !important;
+        border: 1px solid #30363d !important;
+        border-top: none !important;
+        border-bottom-left-radius: 6px !important;
+        border-bottom-right-radius: 6px !important;
+    }
+
+    /* Custom Badges */
+    .badge-primary { background-color: #1f6beb; color: #ffffff !important; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; display: inline-block; }
+    .badge-success { background-color: #238636; color: #ffffff !important; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; display: inline-block; }
+    .badge-warning { background-color: #9e6a03; color: #ffffff !important; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; display: inline-block; }
+
+    /* Info Box Fix */
+    div[data-testid="stMarkdownContainer"] > div.stAlert {
+        background-color: #161b22 !important;
+        color: #e6edf3 !important;
+        border: 1px solid #30363d !important;
+    }
 
     /* Clean Dividers */
-    hr { border-top: 1px solid #e5e7eb; margin: 2rem 0; }
+    hr { border-top: 1px solid #30363d !important; margin: 2rem 0; }
     </style>
 """, unsafe_allow_html=True)
 
@@ -34,7 +100,7 @@ with st.sidebar:
     
     st.divider()
     
-    # İletişim
+    # Contact
     st.subheader("📫 Contact")
     st.markdown("✉️ cinaregeberk00@gmail.com")
     st.markdown("📞 +90 505 093 4509")
@@ -42,7 +108,7 @@ with st.sidebar:
 
     st.divider()
 
-    # Yetenekler
+    # Competencies
     st.subheader("🛠️ Core Competencies")
     st.write("""
     • Business Development & Pitching  
@@ -70,16 +136,15 @@ with col_head1:
     st.title("Ege Berk Çınar")
     st.markdown("### :blue[Founder & Independent Researcher]")
     st.write("""
-    Yapay zeka, sürdürülebilirlik ve teknoloji odaklı sosyal girişimcilik ekseninde R&D projeleri geliştiren ve etki odaklı komüniteler kuran araştırmacı. 
-    Ulusal/uluslararası alanda kabul görmüş havacılık-uzay yayınları, dereceye girmiş teknoloji girişimleri ve gençlik odaklı ekosistem projelerine liderlik etmektedir.
+    Researcher developing R&D projects and building impact-driven communities at the intersection of artificial intelligence, sustainability, and technology-focused social entrepreneurship. Leading nationally and internationally accepted aerospace publications, award-winning technology ventures, and youth-oriented ecosystem initiatives.
     """)
 
 with col_head2:
-    st.metric(label="Lise Mezuniyet Notu", value="98.5 / 100", delta="Ortaklar Fen Lisesi")
+    st.metric(label="High School Graduation GPA", value="98.5 / 100", delta="Ortaklar Science High School")
 
 st.divider()
 
-# --- ÖNE ÇIKAN BAŞARILAR (KPI CARDS) ---
+# --- HIGHLIGHTED ACHIEVEMENTS (KPI CARDS) ---
 st.subheader("🏆 Highlighted Achievements")
 kpi1, kpi2, kpi3, kpi4 = st.columns(4)
 
@@ -105,21 +170,20 @@ with iac_l:
     st.subheader("FireGuard-1: AI-Based Predictive Wildfire Early Warning System")
     st.caption("Sole Author & Lead Researcher | 2025 – Present")
     st.write("""
-    **FireGuard-1**, çok kaynaklı uydu verilerini yapay zeka modelleriyle harmanlayarak orman yangınlarını yayılmadan önce tespit ve tahmin eden bir erken uyarı sistemidir. 
-    Proje, gerçek zamanlı risk değerlendirmesi ve hassas çevreleme takibi imkanı sunar.
+    **FireGuard-1** is an early warning system that combines multi-source satellite data with artificial intelligence models to detect and predict wildfires before they spread. The project enables real-time risk assessment and precise perimeter tracking.
     """)
     st.markdown("""
-    * **Sunum Tipi:** 10 Dakikalık Sözlü Sunum (Oral Presentation)
-    * **Sempozyum:** B4 — 33rd IAA Symposium on Small Satellite Missions
-    * **İndeksleme:** SCOPUS & EI Compendex indeksli, DOI atamalı, IAF Digital Library ve Kongre Bildiriler Kitabı (ISSN).
+    * **Presentation Type:** 10-Minute Oral Presentation
+    * **Symposium:** B4 — 33rd IAA Symposium on Small Satellite Missions
+    * **Indexing:** SCOPUS & EI Compendex indexed, assigned DOI, published in IAF Digital Library and Congress Proceedings (ISSN).
     """)
 
 with iac_r:
     st.info("""
-    **Yayın Detayları**
-    - **Oturum:** GTS.5
-    - **Tarih:** 6 Ekim 2026
-    - **Konum:** Hall 28, Antalya
+    **Publication Details**
+    - **Session:** GTS.5
+    - **Date:** October 6, 2026
+    - **Location:** Hall 28, Antalya
     - **Paper ID:** IAC-26,B4,9-GTS.5,11,x114716
     """)
 
@@ -134,17 +198,17 @@ with st.expander("🌾 TROIA | AI-Powered Sustainable Agriculture", expanded=Tru
     with t_col1:
         st.markdown("**Project Lead** | 2025 - Present")
         st.write("""
-        Hidrojel teknolojisi kullanarak mahsule özel gübre formülasyonunu optimize eden ve çiftçiler için tedarikçi kararlarını otomatikleştiren yapay zeka ajanı destekli sistem.
+        An AI agent-assisted system that optimizes crop-specific fertilizer formulations using hydrogel technology and automates supplier decision-making for farmers.
         
-        * **COP31 Hazırlığı:** Birleşmiş Milletler İklim Değişikliği Konferansı'nda (COP31) ölçeklenebilir sürdürülebilir tarım çözümlerini sunmak üzere geliştirmeler sürdürülmektedir.
-        * **Yarışmalar:** TEKNOFEST Tarım Teknolojileri kategorisinde aktif olarak yarışmaktadır.
+        * **COP31 Preparation:** Ongoing developments to showcase scalable sustainable agriculture solutions at the UN Climate Change Conference (COP31).
+        * **Competitions:** Actively competing in the TEKNOFEST Agricultural Technologies category.
         """)
     with t_col2:
-        st.markdown("""<span class="badge-success">Aktif / Geliştirme</span>""", unsafe_allow_html=True)
+        st.markdown("""<span class="badge-success">Active / In Development</span>""", unsafe_allow_html=True)
         st.write("")
-        st.write("• Yapay Zeka Ajanları")
-        st.write("• Hidrojel Teknolojisi")
-        st.write("• COP31 İklim Hedefleri")
+        st.write("• AI Autonomous Agents")
+        st.write("• Hydrogel Technology")
+        st.write("• COP31 Climate Goals")
 
 # Venture 2: KarbonAT
 with st.expander("🌱 KarbonAT | Sustainability Tech for Hospitality", expanded=True):
@@ -152,18 +216,18 @@ with st.expander("🌱 KarbonAT | Sustainability Tech for Hospitality", expanded
     with k_col1:
         st.markdown("**Co-Founder** | 2024 - Present")
         st.write("""
-        Turizm ve konaklama sektörü için geliştirilmiş yapay zeka destekli karbon ayak izi takibi ve sürdürülebilirlik yönetim sistemi.
+        An AI-powered carbon footprint tracking and sustainability management platform developed for the tourism and hospitality sector.
         
-        * **TEKNOFEST Başarısı:** Turizm Teknolojileri kategorisinde Türkiye geneli **Top 17 (Ulusal Finalist)**.
-        * **Samsung Solve for Tomorrow:** Sürdürülebilir inovasyon ve teknik yaygınlaştırma odağıyla **Çeyrek Finalist (İlk 40 Proje)** seçildi.
-        * **Saha Entegrasyonu:** Sistem entegrasyonu ve gerçek dünya verimliliğini doğrulamak için yaz dönemi pilot programları yürütülmektedir.
+        * **TEKNOFEST Achievement:** Selected as a **Top 17 National Finalist** in the Tourism Technologies category.
+        * **Samsung Solve for Tomorrow:** Named a **Quarter-Finalist (Top 40 Projects)** focused on sustainable innovation and technical deployment.
+        * **Field Integration:** Conducting summer pilot programs to validate system integration and real-world efficiency.
         """)
     with k_col2:
-        st.markdown("""<span class="badge-warning">Pilot Uygulama</span>""", unsafe_allow_html=True)
+        st.markdown("""<span class="badge-warning">Pilot Testing</span>""", unsafe_allow_html=True)
         st.write("")
         st.write("• TEKNOFEST Top 17")
         st.write("• Samsung Solve Top 40")
-        st.write("• LLM & Karbon Analitiği")
+        st.write("• LLM & Carbon Analytics")
 
 st.divider()
 
@@ -173,44 +237,44 @@ st.header("📣 Leadership & Ecosystem Building")
 lead_col1, lead_col2 = st.columns(2)
 
 with lead_col1:
-    st.subheader("🚀 Vision Up!")
+    st.subheader("🚀 VisionUp!")
     st.markdown("**Founder** | Aydın, Turkey | 2025 – Present")
     st.write("""
-    Aydın'da girişimcilik ve inovasyon kültürünü gençlik düzeyinde yaygınlaştırmak amacıyla kurulan topluluk.
+    A regional tech community established to promote entrepreneurship and innovation culture among youth in Aydın.
     
-    * Bölgesel atölyeler, etkinlikler ve inovasyon webinarlarına liderlik edilmektedir.
-    * Gençlerin fikirlerini projeye dönüştürmelerini sağlayacak ekosistem altyapısı oluşturulmaktadır.
+    * Leading regional workshops, events, and innovation webinars.
+    * Building ecosystem infrastructure to empower youth in turning ideas into impactful projects.
     """)
 
 with lead_col2:
     st.subheader("🎓 Leadership Academy")
     st.markdown("**President** | 2022 – 2024")
     st.write("""
-    Lise geneli 250+ öğrenciye ulaşan, 12 kişilik çekirdek ekibe sahip öğrenci liderliği organizasyonu.
+    A student leadership organization managing a 12-person core team and reaching 250+ students across the school.
     
-    * **Düzenlenen Etkinlikler:** 8 üst düzey kadın liderin katıldığı *Dünya Kadınlar Günü İş Zirvesi*, 7 adet sektör odaklı kariyer söyleşisi.
-    * **Sosyal Etki:** Kitap bağış kampanyaları, alt gelir grubundaki aileler için kış yardımı ve hayvan refahı projeleri.
+    * **Organized Events:** Hosted the *International Women's Day Business Summit* featuring 8 prominent female leaders, along with 7 industry-focused career talks.
+    * **Social Impact:** Spearheaded book donation drives, winter assistance programs for low-income families, and animal welfare initiatives.
     """)
 
 st.divider()
 
 # --- RESEARCH, ACADEMICS & AWARDS ---
-st.header("🧪 Research, Academic & MUN Highlights")
+st.header("🧪 Research, Academics & Honors")
 
-tab_res, tab_awards = st.tabs(["📚 Sosyal & Fen Bilimleri Araştırmaları", "🏆 Yarışma ve MUN Dereceleri"])
+tab_res, tab_awards = st.tabs(["📚 Social & Natural Sciences Research", "🏆 Competitions & MUN Honors"])
 
 with tab_res:
-    st.markdown("### Kültür & Araştırma Projeleri")
+    st.markdown("### Cultural & Academic Research")
     st.write("""
-    * **Türk Destanları Kültür Araştırması (2024–2025):** *Manas Destanı* ve *Satuq Buğra Han Destanı* üzerine anlatısal çerçeveler ve kültürel arketiplerin evrimini inceleyen stilistik ve kültürel analiz makalesi/araştırması.
-    * **Şamanizm ve Modern Türk Kültürü (4. Uluslararası Doğa Bilimleri Araştırma Konferansı):** TÜBİTAK 2204-A kapsamında sunulan "Eski Türk İnancı Şamanizmin Modern Türk Kültürüne Etkileri" başlıklı bildiri sunumu.
+    * **Turkic Epics Cultural Study (2024–2025):** Stylistic and cultural research analyzing narrative frameworks and the evolution of cultural archetypes in the *Epic of Manas* and the *Satuq Bughra Khan Epic*.
+    * **Shamanism and Modern Turkic Culture (4th International Natural Sciences Research Conference):** Paper presentation titled "The Effects of Ancient Turkic Shamanism on Modern Turkic Culture" presented within the scope of TÜBİTAK 2204-A.
     """)
 
 with tab_awards:
-    st.markdown("### Dereceler & Ödüller")
+    st.markdown("### Honors & Awards")
     st.write("""
-    * **TALES Bilim Olimpiyatları:** Türkiye 8.si (Ulusal Derece ve Başarı Sertifikası / Madalya).
-    * **Model United Nations (MUN):** MUNAAS24, DaytMUN24, MUNAAS25 ve TRMUN25 konferanslarında *Best Delegate* ve *Outstanding Delegate* ödülleri.
+    * **TALES Science Olympiads:** Ranked 8th in Turkey (National Award, Certificate of Excellence & Medal).
+    * **Model United Nations (MUN):** Recipient of *Best Delegate* and *Outstanding Delegate* awards across MUNAAS24, DaytMUN24, MUNAAS25, and TRMUN25 conferences.
     """)
 
 # --- FOOTER ---
