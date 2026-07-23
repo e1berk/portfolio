@@ -8,7 +8,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# --- CUSTOM CSS (Contrast & Dark/Light Mode Fixes) ---
+# --- CUSTOM CSS (Updated for Better Readability & Bigger Name) ---
 st.markdown("""
     <style>
     /* Force consistent background and text colors */
@@ -17,18 +17,50 @@ st.markdown("""
         color: #e6edf3 !important;
     }
     
-    /* Main Headings */
-    h1, h2, h3, h4, h5, h6 {
-        color: #ffffff !important;
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-        font-weight: 700;
+    /* === GENEL YAZI TİPİ BOYUTU VE AİLE === */
+    html, body, [class*="css"] {
+        font-size: 16px !important; /* Genel gövde metni biraz büyütüldü */
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
     }
+
+    /* === İSİM VE BAŞLIK BÜYÜTME DÜZENLEMESİ === */
+    
+    /* Sayfa Ana Başlığı (Ege Berk Çınar) */
+    div[data-testid="stMarkdownContainer"] > h1:first-of-type {
+        font-size: 52px !important; /* Çok daha büyük yapıldı */
+        margin-bottom: 10px !important;
+    }
+
+    /* İsim Altı Meslek Başlığı (Founder & Independent Researcher) */
+    div[data-testid="stMarkdownContainer"] > h3 > span.st-emotion-cache-1jicn95 {
+        font-size: 26px !important; /* Artık daha belirgin */
+        font-weight: 600 !important;
+    }
+    
+    /* Sidebar İsim Başlığı */
+    section[data-testid="stSidebar"] > div > div > div > div[data-testid="stMarkdownContainer"] > h1 {
+        font-size: 32px !important; /* Sidebar'daki isim de büyütüldü */
+        margin-bottom: 5px !important;
+    }
+    
+    /* Sidebar Title Captions */
+    section[data-testid="stSidebar"] > div > div > div > div[data-testid="stMarkdownContainer"] > p > span {
+        font-size: 17px !important; /* Sidebar captionleri büyütüldü */
+    }
+
+    /* Main Headings (H1-H6) for other sections */
+    h2, h3, h4 {
+        color: #ffffff !important;
+        font-weight: 700 !important;
+    }
+    h2 { font-size: 36px !important; }
+    h3 { font-size: 24px !important; }
+    h4 { font-size: 20px !important; }
     
     /* Paragraphs and Text */
     p, li, span, div, label {
         color: #c9d1d9 !important;
-        font-size: 1.02rem;
-        line-height: 1.6;
+        line-height: 1.8 !important; /* Okunabilirlik için satır aralığı artırıldı */
     }
 
     /* Sidebar Styling */
@@ -49,16 +81,16 @@ st.markdown("""
     }
     [data-testid="stMetricLabel"] {
         color: #8b949e !important;
-        font-size: 0.9rem !important;
+        font-size: 16px !important; /* Metrik etiketleri büyütüldü */
     }
     [data-testid="stMetricValue"] {
         color: #58a6ff !important;
-        font-size: 1.6rem !important;
+        font-size: 40px !important; /* Metrik değerleri büyütüldü */
         font-weight: bold !important;
     }
     [data-testid="stMetricDelta"] {
         color: #3fb950 !important;
-        font-size: 0.85rem !important;
+        font-size: 17px !important; /* Metrik alt metinleri büyütüldü */
     }
 
     /* Expander Fixes */
@@ -66,6 +98,7 @@ st.markdown("""
         background-color: #161b22 !important;
         color: #ffffff !important;
         border-radius: 6px !important;
+        font-size: 18px !important; /* Expander başlığı büyütüldü */
     }
     .streamlit-expanderContent {
         background-color: #0d1117 !important;
@@ -74,21 +107,30 @@ st.markdown("""
         border-bottom-left-radius: 6px !important;
         border-bottom-right-radius: 6px !important;
     }
+    /* İçerik içindeki listeler ve metinler */
+    .streamlit-expanderContent li, .streamlit-expanderContent p {
+        font-size: 17px !important;
+    }
 
     /* Custom Badges */
-    .badge-primary { background-color: #1f6beb; color: #ffffff !important; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; display: inline-block; }
-    .badge-success { background-color: #238636; color: #ffffff !important; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; display: inline-block; }
-    .badge-warning { background-color: #9e6a03; color: #ffffff !important; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; display: inline-block; }
+    .badge-primary { background-color: #1f6beb; color: #ffffff !important; padding: 6px 16px; border-radius: 9999px; font-weight: 600; font-size: 17px !important; display: inline-block; }
+    .badge-success { background-color: #238636; color: #ffffff !important; padding: 6px 16px; border-radius: 9999px; font-weight: 600; font-size: 17px !important; display: inline-block; }
+    .badge-warning { background-color: #9e6a03; color: #ffffff !important; padding: 6px 16px; border-radius: 9999px; font-weight: 600; font-size: 17px !important; display: inline-block; }
 
     /* Info Box Fix */
     div[data-testid="stMarkdownContainer"] > div.stAlert {
         background-color: #161b22 !important;
         color: #e6edf3 !important;
         border: 1px solid #30363d !important;
+        padding: 1.5rem !important;
+    }
+    /* Info box içindeki metinler */
+    div.stAlert p {
+        font-size: 17px !important;
     }
 
     /* Clean Dividers */
-    hr { border-top: 1px solid #30363d !important; margin: 2rem 0; }
+    hr { border-top: 1px solid #30363d !important; margin: 3rem 0 !important; }
     </style>
 """, unsafe_allow_html=True)
 
@@ -237,7 +279,7 @@ st.header("📣 Leadership & Ecosystem Building")
 lead_col1, lead_col2 = st.columns(2)
 
 with lead_col1:
-    st.subheader("🚀 VisionUp!")
+    st.subheader("🚀 Vision Up!")
     st.markdown("**Founder** | Aydın, Turkey | 2025 – Present")
     st.write("""
     A regional tech community established to promote entrepreneurship and innovation culture among youth in Aydın.
