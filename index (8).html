@@ -1,0 +1,1139 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ege Berk Çınar — Girişimci ve Yapay Zekâ Araştırmacısı</title>
+<meta name="description" content="KarbonAt’ın kurucusu ve FireGuard-1’in tek yazarı Ege Berk Çınar’ın girişim, araştırma ve topluluk çalışmaları.">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Ege Berk Çınar — Girişimci ve Yapay Zekâ Araştırmacısı">
+<meta property="og:description" content="KarbonAt’ın kurucusu ve FireGuard-1’in tek yazarı Ege Berk Çınar’ın girişim, araştırma ve topluluk çalışmaları.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ege Berk Çınar — Girişimci ve Yapay Zekâ Araştırmacısı">
+<meta name="twitter:description" content="KarbonAt’ın kurucusu ve FireGuard-1’in tek yazarı Ege Berk Çınar’ın girişim, araştırma ve topluluk çalışmaları.">
+<meta name="theme-color" content="#F2EFF6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 1V39M1 20H39M6 6L34 34M34 6L6 34' stroke='%234C2BE8' stroke-width='6'/%3E%3C/svg%3E">
+<!-- MEDYA AYARLARI
+  Görselleri assets/images, logoları assets/logos içine ekleyin.
+  Yalnızca eklediğiniz dosyaların available değerini true yapın.
+  PNG için kayda ext: "png" yazabilirsiniz. Varsayılan sıralama SVG, ardından PNG.
+  PDF'yi assets/docs içine koyduğunuzda pdfAvailable değerini true yapın.
+-->
+<script>
+const CONFIG = {
+ SITE_URL: "",
+ knotPath: "",
+ karbonat: {metrics: {pilots: 2, emissions: "493+", criteria: 42}, hasatRole: "participant"},
+ fireguard: {pdfPath: "./assets/docs/fireguard1-iac2026.pdf", pdfAvailable: false},
+ images: {
+  "portrait-hero": {available: false, path: "./assets/images/portrait-hero.webp", alt:["Ege Berk Çınar portresi","Portrait of Ege Berk Çınar"]},
+  "karbonat-stage": {available: false, path: "./assets/images/karbonat-stage.webp", alt:["Ege Berk Çınar, Samsung Solve for Tomorrow finalinde KarbonAt’ı sunarken","Ege Berk Çınar presenting KarbonAt at the Samsung Solve for Tomorrow final"]},
+  "iac2026-stage": {available: false, path: "./assets/images/iac2026-stage.webp", alt:["Ege Berk Çınar, IAC 2026’da FireGuard-1’i sunarken","Ege Berk Çınar presenting FireGuard-1 at IAC 2026"]},
+  "hasat2026-solo": {available: false, path: "./assets/images/hasat2026-solo.webp", alt:["HASAT 2026 Zirvesi’nde Ege Berk Çınar","Ege Berk Çınar at the HASAT 2026 Summit"]}
+ }
+};
+const LOGOS = {
+  "karbonat": {available: false},
+  "fireguard1": {available: false},
+  "visionup": {available: false},
+  "teknopark-istanbul-hasat": {available: false},
+  "adu-tto": {available: false},
+  "adu": {available: false},
+  "t3-vakfi": {available: false},
+  "rospin": {available: false},
+  "gdg-adu": {available: false},
+  "samsung-sft": {available: false},
+  "teknofest": {available: false},
+  "iac-2026": {available: false},
+  "tubitak": {available: false},
+  "tales": {available: false},
+  "tga": {available: false},
+  "gstc": {available: false}
+};
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+<style>
+:root{
+ --bg-light:#F2EFF6;--bg-light-alt:#E8E3F1;--ink-dark:#151022;--ink-muted:#524869;
+ --rule-light:rgba(21,16,34,.12);--violet-light:#4C2BE8;--violet-light-hover:#391BC0;
+ --violet-tint:rgba(76,43,232,.08);--bg-dark:#0C0914;--bg-dark-elev:#140F21;
+ --ink-light:#EDE9F5;--ink-light-muted:#9D94B4;--rule-dark:rgba(237,233,245,.13);
+ --violet-dark:#9E86FF;--signal-carbon:#047857;--signal-fire:#DC5A30;
+ --ink:var(--ink-dark);--soft:var(--ink-muted);--rule:var(--rule-light);--accent:var(--violet-light);
+ --display:"Bricolage Grotesque","Arial",sans-serif;--mono:"IBM Plex Mono",Consolas,monospace;
+ --ease:cubic-bezier(.22,1,.36,1);--nav:84px;--pad:clamp(24px,6.4vw,132px);
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--nav);scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg-light);color:var(--ink);font:500 16px/1.68 Manrope,Arial,sans-serif;margin:0;overflow-x:clip}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.025;z-index:40;background-image:var(--grain,none);background-repeat:repeat}
+.night{--ink:var(--ink-light);--soft:var(--ink-light-muted);--accent:var(--violet-dark);--rule:var(--rule-dark);color:var(--ink);background:var(--bg-dark);color-scheme:dark}
+.wrap{width:min(1480px,100% - 2 * var(--pad));margin-inline:auto}
+[hidden]{display:none!important}
+a,button,label{cursor:pointer;color:inherit;text-decoration:none;font:inherit;touch-action:manipulation}
+button{border:0;background:none;padding:0;text-align:inherit}
+:focus-visible,label:focus-within{outline:2px solid var(--accent);outline-offset:5px}
+::selection{background:#cbbff3;color:var(--ink-dark)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.brand,.big,.readout b{font:600 1em/1.07 var(--display);letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(44px,6.25vw,102px);margin-bottom:clamp(35px,4vw,68px)}
+h3{font-size:clamp(21px,1.66vw,28px);line-height:1.18}
+p{max-width:65ch;color:var(--soft);text-wrap:pretty}
+small,time,.metrics b,.measure b,.compare strong{font:500 14px/1.5 var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+i{font-style:normal}
+.icon{width:1.16em;height:1.16em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;vertical-align:middle;flex:none}
+.link,.primary,.role,.shortcuts,.shortcuts>span,.actions,.menuLinks,.controls,.top,.line,.arrows,.partners,.incubator,.over,.plothead,.measure>div,.emails>div,.end,.tabs,.choices{display:flex;align-items:center}
+.link,.primary{position:relative;display:inline-flex;gap:.4em;font-weight:600;line-height:1.45}
+.link:after{content:"";position:absolute;inset:auto 0 -3px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.link:hover:after,.link[aria-current]:after,label:focus-within:after{transform:scaleX(1)}
+.link:hover,.link[aria-current],.copy:hover,.close:hover,.arrows button:hover,.controls [aria-pressed=true]{color:var(--accent)}
+.link .icon{width:1em;height:1em}
+.primary{background:var(--accent);color:var(--bg-light);border-radius:100px;padding:16px 25px;gap:19px;transition:transform .32s var(--ease);justify-content:center}
+.primary:hover{background:var(--violet-light-hover)}
+.night .primary{color:var(--bg-dark)}
+.night .primary:hover{background:var(--ink-light)}
+.actions,.partners{gap:18px 30px;margin-top:24px;flex-wrap:wrap}
+.skip{position:fixed;left:12px;top:8px;padding:10px;background:var(--bg-light);transform:translateY(-150%);z-index:45}
+.skip:focus{transform:none}
+header{position:fixed;inset:0 0 auto;z-index:20;color:var(--ink)}
+header:before{content:"";position:absolute;inset:0;z-index:-1;background:var(--bg-light);opacity:0;transition:opacity .35s}
+header.scrolled:before{opacity:.97}
+header.scrolled{border-bottom:1px solid var(--rule)}
+.progress{position:absolute;inset:0 0 auto;height:2px;transform:scaleX(0);transform-origin:left;background:var(--accent)}
+.top{height:var(--nav);gap:clamp(20px,3.1vw,58px);font-size:15px}
+.brand{font-size:38px;letter-spacing:-.085em;font-weight:700;line-height:1;padding-bottom:6px}
+.brand i,footer h2 i{color:var(--accent)}
+.menuLinks{margin-inline:auto;gap:clamp(20px,3vw,52px)}
+.controls{font-size:13px;gap:8px;font-weight:600;color:var(--soft)}
+.controls i{opacity:.55}
+.controls button,.arrows button,.close,.copy,.menu{min-height:42px}
+.contactLink{color:var(--accent)}
+.menu{display:none}
+#home{isolation:isolate;position:relative;padding-top:var(--nav)}
+#canvas,.silk-fade{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#canvas{opacity:.32}
+.silk-fade{background:linear-gradient(55deg,var(--bg-light) 14%,transparent 51%)}
+.hero{position:relative;display:grid;grid-template-columns:57% 43%;align-items:center;min-height:clamp(555px,100svh - var(--nav) - 166px,940px);padding-block:clamp(46px,6vh,100px)}
+.lead{z-index:1;position:relative}
+.role{font-weight:600;letter-spacing:-.022em;gap:11px;font-size:clamp(16px,1.25vw,22px);color:var(--accent);animation:clear .63s var(--ease)}
+.role .icon{width:1.26em;height:1.26em}
+h1{font-size:clamp(51px,6.7vw,113px);line-height:1.08;font-weight:700;margin:20px 0 25px -.04em;overflow-wrap:anywhere;clip-path:inset(-.12em -.2em -.16em)}
+h1 span{display:block;animation:open .65s var(--ease)}
+h1 span:after{content:"";display:inline-block;width:.13em;height:.13em;background:var(--accent);border-radius:50%;margin-left:.03em}
+@keyframes open{from{transform:translateY(118%)}}
+@keyframes clear{from{opacity:.25;transform:translateX(-8px)}}
+.lead p{max-width:min(46ch,93%);font-size:clamp(17px,1.36vw,23px);letter-spacing:-.018em;line-height:1.68}
+.lead strong{font-weight:600;color:var(--ink);white-space:nowrap}
+.hero .actions{margin-top:34px;gap:clamp(24px,3.1vw,54px)}
+.research{gap:12px}
+.research .icon{color:var(--accent);width:1.15em;height:1.15em}
+.shortcuts{margin-top:clamp(30px,5.5vh,68px);font-size:14px;color:var(--soft);gap:12px 24px;flex-wrap:wrap}
+.shortcuts>span{gap:6px}
+.shortcuts>span:after{content:"";width:30px;height:1px;background:var(--rule);margin-left:15px}
+.shortcuts .link{gap:5px}
+figure{position:relative;aspect-ratio:4/3;isolation:isolate;width:100%;display:grid;place-items:center}
+.hero figure{position:absolute;right:-3.3%;width:min(49%,73svh);aspect-ratio:1;align-self:center}
+figure img{display:block;position:absolute;inset:0;height:100%;width:100%;object-fit:cover;transition:opacity .32s var(--ease)}
+figure:not(.ready) img:not(.knot-art){opacity:0}
+figure.ready .knot-art{display:none}
+.knot-art{pointer-events:none}
+.hero .knot-art{object-fit:contain}
+.photos figure,.paper figure{overflow:hidden;border-radius:16px;background:#e4dfed}
+#fireguard figure{background:#201931}
+.photos .knot-art,.paper .knot-art{height:auto;aspect-ratio:1;top:50%;bottom:auto;opacity:.19;transform:translateY(-50%) rotate(var(--turn)) scale(2.15)}
+[data-image="karbonat-stage"]{--turn:77.349deg}
+[data-image="hasat2026-solo"]{--turn:154.699deg}
+.paper .knot-art{--turn:232.048deg;opacity:.24}
+figure:not(.ready) figcaption{z-index:1}
+figure:not(.ready):not([data-image="portrait-hero"]) figcaption{bottom:12px;left:16px}
+.hero figure.ready{width:min(33%,45svh);aspect-ratio:3/4;right:4%}
+.hero figure img:not(.knot-art){border-radius:48% 48% 3px 3px}
+figure.ready figcaption{display:none}
+figcaption{position:absolute;bottom:0;left:0;color:var(--soft);font-size:12px;letter-spacing:.015em}
+.hero figcaption{left:auto;right:7%;bottom:1.8%}
+.strip{padding-bottom:32px}
+.line,.over,.plothead,.measure>div,.end{justify-content:space-between;gap:18px}
+.line h2{font:600 14px Manrope,sans-serif;color:var(--soft);margin:0;letter-spacing:0}
+.line i{height:1px;background:var(--rule);flex:1}
+.arrows{gap:12px}
+.arrows button{width:30px;text-align:center}
+.arrows button:first-child{transform:rotate(90deg)}
+.arrows button:last-child{transform:rotate(-90deg)}
+.logos{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 150px)/6);gap:30px;align-items:center;scroll-snap-type:x mandatory;overflow-x:auto;scrollbar-width:none;margin-top:18px;padding:6px 0}
+.logos::-webkit-scrollbar{display:none}
+.word{display:inline-flex;align-items:center;font:600 16px/1.08 var(--display);letter-spacing:-.02em;color:var(--ink);opacity:.62;transition:opacity .24s}
+.word:hover{color:var(--accent);opacity:1}
+.word img{max-width:100%;height:38px;width:130px;object-fit:contain;filter:grayscale(1)}
+.word:hover img{filter:none}
+.logos .word{scroll-snap-align:start;justify-content:center;text-align:center;font-size:clamp(17px,1.58vw,27px);min-height:52px;font-weight:700;text-wrap:balance}
+.logos [data-logo="samsung-sft"],.logos [data-logo="teknopark-istanbul-hasat"]{font-size:clamp(16px,1.36vw,23px);letter-spacing:-.035em}
+.logos [data-logo="teknofest"]{font-style:italic;letter-spacing:-.045em}
+.logos [data-logo="rospin"]{letter-spacing:.065em;font-weight:500}
+.logos [data-logo="iac-2026"]{font-size:clamp(20px,1.95vw,32px);letter-spacing:-.06em}
+.chapter{padding-block:clamp(78px,8.2vw,144px)}
+.chapter.wrap{border-top:1px solid var(--rule)}
+.over{font-size:17px;color:var(--accent);margin-bottom:20px;font-weight:600}
+.over time{color:var(--soft)}
+.big{font-size:clamp(28px,2.85vw,48px);line-height:1.21;color:var(--ink);max-width:35ch}
+.split,.paper,.story,.photos{display:grid;grid-template-columns:1fr 1fr;gap:7%}
+.split .link{font-size:15px;color:var(--accent)}
+.metrics{display:grid;grid-template-columns:.9fr 1.4fr 1fr;gap:3%;border-top:1px solid var(--rule);margin-top:62px;padding-top:30px;color:var(--soft)}
+.metrics b{display:inline-block;font-size:clamp(42px,5.8vw,90px);line-height:1.28;letter-spacing:-.075em;color:var(--accent)}
+.metrics small{font-size:clamp(16px,1.65vw,28px)}
+.metrics>div>span{display:block;margin-top:4px}
+.mid{font-size:clamp(30px,3.5vw,56px);margin:clamp(65px,7vw,120px) 0 35px}
+.flow{position:relative;display:grid;grid-template-columns:repeat(4,1fr);padding-top:155px}
+.river{position:absolute;top:0;left:0;width:100%;height:160px;overflow:visible;pointer-events:none}
+.river path{stroke:var(--accent);fill:none;stroke-width:1.8;vector-effect:non-scaling-stroke}
+.river .branch{opacity:.35;transition:opacity .3s}
+.river .branch.active{opacity:1}
+.river .node{fill:var(--bg-light);stroke:var(--accent);stroke-width:2}
+.river .node.active{fill:var(--accent)}
+.flow button{padding:12px 8%;text-align:center;font:600 clamp(18px,1.55vw,26px)/1.28 var(--display);color:var(--soft);letter-spacing:-.025em;align-self:start;text-wrap:balance}
+.flow button[aria-pressed=true]{color:var(--accent)}
+.details{margin:32px auto 0;text-align:center;min-height:92px}
+.details p{margin-inline:auto}
+.details p.enter{animation:reveal .43s var(--ease)}
+@keyframes reveal{from{clip-path:inset(0 100% 0 0);transform:translateX(-6px)}to{clip-path:inset(0)}}
+#karbonat>.partners{justify-content:center;margin-top:0}
+.photos{grid-template-columns:1.15fr .85fr;align-items:end;margin-top:65px}
+.photos p{font-size:14px;margin-top:14px}
+.row{position:relative;display:grid;grid-template-columns:13% 26% 1fr 12%;gap:3%;align-items:start;padding:32px 0;border-top:1px solid var(--rule);isolation:isolate}
+.row:before{content:"";position:absolute;inset:0 -1%;z-index:-1;background:var(--bg-light-alt);opacity:0;transition:opacity .32s}
+.row h3{grid-column:2;transition:transform .38s var(--ease)}
+.row time{color:var(--soft);margin-top:3px}
+.row .word{justify-self:end;text-align:right;max-width:100%;align-self:center}
+.incubator{gap:32px;border-top:1px solid var(--rule);padding:26px 0}
+.journey{position:relative;padding-left:28px}
+.journey:after{position:absolute;inset:0 auto 0 0;content:"";width:2px;background:var(--accent);transform-origin:top;transform:scaleY(var(--read,0))}
+.tools .row{grid-template-columns:30% 1fr;padding:24px 0}
+.tools .row h3{grid-column:1}
+#fireguard{position:relative}
+.room-cap{position:absolute;left:0;right:0;overflow:hidden;pointer-events:none;height:clamp(44px,7.5vw,108px);background:var(--bg-light)}
+.room-cap.in{bottom:calc(100% - 1px)}
+.room-cap.out{top:calc(100% - 1px)}
+.room-cap i{display:block;height:100%;width:100%;background:var(--bg-dark);border-radius:50% 50% 0 0 / 100% 100% 0 0;transform:scaleY(0);transform-origin:bottom}
+.room-cap.out i{border-radius:0 0 50% 50% / 0 0 100% 100%;transform-origin:top}
+.story{grid-template-columns:49% 44%;align-items:start;margin:55px 0}
+.scene{position:sticky;top:max(calc(var(--nav) + 12px),50svh - 223px);background:var(--bg-dark-elev);padding:clamp(20px,2.4vw,42px);border-radius:20px}
+.tabs,.choices{gap:20px;flex-wrap:wrap}
+.tabs{justify-content:space-between;border-bottom:1px solid var(--rule);gap:8px}
+.tabs button,.choices button{font-weight:600;font-size:15px;min-height:42px;position:relative;color:var(--soft)}
+.tabs button:after,.choices button:after{content:"";position:absolute;inset:auto 0 -1px;background:currentColor;height:2px;transform:scaleX(0);transition:transform .3s var(--ease)}
+.tabs button[aria-pressed=true],.choices button[aria-pressed=true],.tabs button:hover,.choices button:hover{color:var(--accent)}
+.tabs button[aria-pressed=true]:after,.choices button[aria-pressed=true]:after{transform:scaleX(1)}
+.tabs button{padding:4px 0 14px}
+.plots{display:grid;min-height:365px}
+.plot{display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding-top:26px;min-width:0}
+.plots>.plot{grid-area:1/1;opacity:0;transform:translateY(7px);transition:opacity .35s,transform .48s var(--ease);pointer-events:none}
+.plots>.plot.current{opacity:1;transform:none;pointer-events:auto}
+.plothead{font:600 clamp(22px,1.95vw,34px)/1.22 var(--display);letter-spacing:-.035em}
+.plothead small{font-size:13px;white-space:nowrap;color:var(--soft)}
+.measure>div{align-items:baseline;font-size:15px}
+.measure b{color:var(--accent);font-size:clamp(18px,1.9vw,34px);white-space:nowrap}
+.bar{height:10px;background:var(--rule);margin:10px 0 16px}
+.bar i{display:block;align-self:stretch;flex:1;background:var(--accent);transform-origin:left;transform:scaleX(var(--v))}
+.loss .bar i{background:var(--signal-fire)}
+.current .bar i,.step .bar i{animation:grow .68s var(--ease)}
+@keyframes grow{from{transform:scaleX(0)}}
+.readout b{display:block;font:500 clamp(32px,4vw,70px) var(--mono);letter-spacing:-.07em;color:var(--accent)}
+.compare{display:grid;grid-template-columns:39% 1fr;gap:6%;align-items:center;font-size:15px}
+.compare strong{display:block;font-size:clamp(16px,1.68vw,29px);white-space:nowrap;color:var(--accent);margin-block:8px}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--violet-dark);position:relative}
+.dots i:after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--signal-fire);opacity:0;transform:scale(.5);transition:transform .35s var(--ease) var(--delay),opacity .3s var(--delay)}
+.dots i:last-child:after,.dots.equal i:nth-child(n+51):after{opacity:1;transform:none}
+.step{min-height:76svh;display:flex;justify-content:center;align-items:start;flex-direction:column;padding:55px 0}
+.step h3,.paper h3{font-size:clamp(26px,2.7vw,44px);margin-bottom:24px}
+.step.active h3{color:var(--accent)}
+.step .plot{display:none}
+.paper{align-items:center;grid-template-columns:56% 38%;gap:6%;padding-top:62px;border-top:1px solid var(--rule)}
+.paper h3{font-size:clamp(24px,2.05vw,36px);line-height:1.23;text-wrap:pretty}
+.paper small{display:block;margin-top:20px;overflow-wrap:anywhere;color:var(--accent)}
+.paper .partners{margin:0 0 25px}
+.paper .actions,dialog .actions{gap:20px;font-size:14px}
+.paper .primary,dialog .primary{padding:13px 20px;gap:10px}
+footer.chapter{padding-bottom:30px}
+.emails{margin-top:28px}
+.emails .link{font:600 clamp(21px,2.2vw,38px)/1.6 var(--display);letter-spacing:-.035em;color:var(--ink);overflow-wrap:anywhere}
+.copy,.close{min-width:40px;text-align:center}
+#toast{min-height:30px;color:var(--accent);margin-top:10px}
+.social .link{width:100%;padding:14px 0;justify-content:space-between;border-top:1px solid var(--rule);color:var(--ink)}
+.end{padding-top:22px;border-top:1px solid var(--rule);margin-top:64px;font-size:14px}
+.end svg{transform:rotate(180deg)}
+dialog.night{background:var(--bg-dark-elev);border:none;border-radius:16px;width:min(930px,94vw);max-height:94dvh;padding:clamp(16px,3vw,36px)}
+dialog::backdrop{background:rgba(12,9,20,.76)}
+dialog .line h2{font:600 23px var(--display);letter-spacing:-.03em;color:inherit}
+#viewer{margin-top:18px}
+#viewer iframe{width:100%;height:62dvh;border:none}
+label input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}
+@media(hover:hover) and (pointer:fine){
+ .row:hover:before{opacity:1}
+ .row:hover h3{transform:translateX(6px)}
+}
+@media(min-width:961px) and (max-height:780px){
+ .hero{min-height:510px;padding-block:36px}
+ .hero figure{width:min(46%,68svh)}
+ .logos{margin-top:10px}
+}
+@media(max-width:1140px){
+ .logos{grid-auto-columns:calc((100% - 120px)/5)}
+ .top{font-size:14px}
+ .row{grid-template-columns:14% 27% 1fr;row-gap:14px}
+ .row .word{grid-column:2;grid-row:2;justify-self:start;text-align:left}
+ .row p{grid-area:1/3/3/4}
+ .tools .row p{grid-area:auto}
+ .shortcuts{gap:12px 16px;font-size:13px}
+ .shortcuts>span:after{width:16px;margin-left:6px}
+ .compare{grid-template-columns:35% 1fr}
+ .dots{gap:3px}
+}
+@media(max-width:960px){
+ :root{--pad:5vw;--nav:72px}
+ .menu{display:block;font-size:21px}
+ .menuLinks{display:none;position:absolute;inset:100% 0 auto;padding:10px var(--pad) 24px;background:var(--bg-light)}
+ .menuLinks.show{display:grid;gap:0}
+ .menuLinks a{padding:10px 0}
+ .brand{margin-right:auto}
+ .hero{grid-template-columns:59% 41%;min-height:clamp(545px,100svh - var(--nav) - 160px,710px)}
+ .hero figure{width:48%;right:-4%}
+ .hero .actions{gap:22px;font-size:15px}
+ .hero .primary{padding:14px 18px;gap:10px}
+ .shortcuts{max-width:330px}
+ .shortcuts>span{width:100%}
+ .shortcuts>span:after{display:none}
+ .logos{grid-auto-columns:calc((100% - 90px)/4)}
+ .split,.story{gap:5%}
+ .story{grid-template-columns:50% 45%}
+ .scene{top:max(calc(var(--nav) + 12px),50svh - 182px);padding:18px}
+ .tabs button,.choices button{font-size:14px}
+ .measure>div{gap:10px}
+ .compare{grid-template-columns:36% 1fr;gap:5%;font-size:14px}
+ .compare strong{font-size:16px}
+ .paper{grid-template-columns:55% 40%;gap:5%}
+ .row{grid-template-columns:16% 28% 1fr}
+}
+@media(max-width:767px){
+ :root{--nav:67px;--pad:max(18px,5.5vw)}
+ .top{gap:clamp(12px,4.6vw,28px);font-size:14px}
+ .brand{font-size:31px}
+ .controls{font-size:12px;gap:5px}
+ .hero{display:flex;flex-direction:column;align-items:stretch;padding:42px 0 20px;min-height:calc(100svh - var(--nav))}
+ .silk-fade{background:linear-gradient(var(--bg-light) 27%,transparent 58%,transparent 78%,var(--bg-light) 98%)}
+ .role{font-size:15px;gap:8px}
+ h1{font-size:clamp(35px,11.4vw,76px);margin:16px 0 18px;white-space:normal}
+ .lead p{font-size:16px;max-width:49ch}
+ .hero .actions{gap:clamp(14px,5.8vw,36px);margin-top:24px;font-size:14px}
+ .hero .primary{padding:13px 17px;gap:8px}
+ .research{gap:6px}
+ .shortcuts{max-width:none;font-size:12px;gap:12px 16px;margin-top:25px}
+ .shortcuts>span{width:auto}
+ .hero figure{position:relative;width:min(100%,430px);right:auto;margin-top:18px}
+ .hero figure.ready{position:relative;width:min(78%,355px);right:auto;margin-top:38px}
+ .hero figcaption{font-size:10px;right:1%}
+ .line{gap:10px}
+ .line h2{font-size:13px}
+ .arrows{gap:4px}
+ .logos{grid-auto-columns:calc((100% - 20px)/2);gap:20px;margin-top:8px}
+ .strip{padding-bottom:25px}
+ .chapter{padding-block:60px}
+ .over{font-size:14px;gap:8px}
+ .over time{font-size:12px;white-space:nowrap}
+ h2{font-size:clamp(40px,11vw,68px);margin-bottom:26px}
+ .big{font-size:26px}
+ .split,.photos,.story,.paper{display:flex;flex-direction:column;gap:28px;align-items:stretch}
+ .metrics{margin-top:38px;padding-top:24px;grid-template-columns:.82fr 1.35fr 1fr;gap:8px}
+ .metrics b{font-size:clamp(34px,9vw,58px)}
+ .metrics small,.metrics span{font-size:13px}
+ .metrics>div>span{line-height:1.45}
+ .flow{display:flex;flex-direction:column;align-items:stretch;padding:0 0 0 66px}
+ .river{width:56px;height:100%}
+ .flow button{min-height:96px;padding:10px 0;text-align:left;width:100%}
+ .details{text-align:left;min-height:115px;margin-top:20px}
+ .row,.tools .row{display:flex;flex-direction:column;gap:13px;padding:22px 0}
+ .row .word{align-self:start;font-size:14px}
+ .incubator{gap:14px;flex-wrap:wrap}
+ .journey{padding-left:18px}
+ .scene{display:none}
+ .story{margin:26px 0 50px}
+ .step{min-height:auto;padding:25px 0;display:block}
+ .step .plot{display:flex;margin-top:25px;padding-top:22px;border-top:1px solid var(--rule);gap:20px}
+ .step h3{color:var(--accent);margin-bottom:16px}
+ .compare{grid-template-columns:37% 1fr}
+ .compare strong{font-size:clamp(16px,4.5vw,24px)}
+ .dots{max-width:190px}
+ .paper{padding-top:42px}
+ .emails .link{font-size:clamp(18px,5.4vw,28px)}
+ .emails>div{justify-content:space-between}
+ .end{font-size:12px;margin-top:42px}
+ footer.chapter{padding-bottom:25px}
+}
+@media(max-width:380px){
+ .shortcuts{gap:10px 13px}
+ .shortcuts>span{width:100%}
+ .hero .actions{font-size:13px;gap:14px}
+ .hero .primary{padding:13px 14px}
+ .choices{gap:16px}
+ .compare strong{font-size:15px}
+ .metrics small{display:block}
+ .end{align-items:start}
+ .end .link{flex:none}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition:none!important;animation:none!important}
+}
+
+</style>
+<noscript><style>.controls,.flow,.js,.scene,.plot,#canvas,.silk-fade,.menu,.copy{display:none}.story{display:block}.step{min-height:0}.menuLinks{display:flex;flex-wrap:wrap;position:static}.top{flex-wrap:wrap;height:auto}.details p{display:block}.hero{grid-template-columns:1fr}.hero figure{display:none}header{position:static}</style></noscript>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="ic-ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="ic-down" viewBox="0 0 24 24"><path d="M12 3v18M4 13l8 8 8-8"/></symbol>
+<symbol id="ic-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="ic-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 4q0-2-2-2H4q-2 0-2 2v10q0 2 2 2"/></symbol>
+<symbol id="ic-pin" viewBox="0 0 24 24"><path d="M12 22Q4 13 4 9a8 8 0 1 1 16 0q0 4-8 13Z"/><circle cx="12" cy="9" r="2.7"/></symbol>
+<symbol id="ic-menu" viewBox="0 0 24 24"><path d="M2 8H22M2 16H22"/></symbol>
+<symbol id="ic-star" viewBox="0 0 32 32"><path d="M16 1v30M1 16h30M5.4 5.4l21.2 21.2M26.6 5.4 5.4 26.6" stroke-width="4.8" stroke-linecap="butt"/></symbol>
+<symbol id="ic-doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM13 2v6h6M9 12h6M9 16h4"/></symbol>
+</defs></svg>
+<a href="#home" class="skip"><span data-en="Skip to content">İçeriğe geç</span></a>
+<header><div class="progress"></div>
+<nav class="wrap top" aria-label="Ana menü" data-label="menu">
+<a href="#home" class="brand" aria-label="Ege Berk Çınar">ebç<i>.</i></a>
+<div class="menuLinks" id="links">
+<a class="link" href="#karbonat">KarbonAt</a>
+<a class="link" href="#fireguard">FireGuard-1</a>
+<a class="link" href="#journey"><span data-en="Journey">Yolculuk</span></a>
+<a class="link" href="#community"><span data-en="Community">Topluluk</span></a>
+</div>
+<div class="controls"><button lang="tr" aria-pressed="true">TR</button><i>/</i><button lang="en" aria-pressed="false">EN</button></div>
+<a class="contactLink link" href="#contact"><span data-en="Contact">İletişim</span> <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a>
+<button class="menu" aria-controls="links" aria-expanded="false" aria-label="Menüyü aç" data-label="open"><svg class="icon" aria-hidden="true"><use href="#ic-menu"/></svg></button>
+</nav></header>
+<main>
+<section id="home" tabindex="-1">
+<canvas id="canvas" aria-hidden="true"></canvas><div class="silk-fade" aria-hidden="true"></div>
+<div class="wrap hero">
+<div class="lead">
+<div class="role" lang="en"><svg class="icon" aria-hidden="true"><use href="#ic-star"/></svg> 18 y/o Founder &amp; AI Researcher</div>
+<h1><span>Ege Berk Çınar</span></h1>
+<p><span data-en="I’m an 18-year-old founder and independent AI researcher. ">18 yaşında bir girişimci ve bağımsız yapay zekâ araştırmacısıyım. </span><strong>KarbonAt</strong><span data-en=" is the platform I founded to automate sustainability reporting for hotels. ">’ın kurucusu olarak otellerin sürdürülebilirlik raporlamasını otomatikleştiriyorum. </span><strong>FireGuard-1</strong><span data-en=" is the subject of my single-author paper at IAC 2026."> üzerine tek yazarlı makalemi IAC 2026’da sundum.</span></p>
+<div class="actions">
+<a href="#karbonat" class="primary"><span data-en="Explore KarbonAt">KarbonAt’ı keşfet</span> <svg class="icon" aria-hidden="true"><use href="#ic-down"/></svg></a>
+<a href="#fireguard" class="link research">FireGuard-1 <svg class="icon" aria-hidden="true"><use href="#ic-down"/></svg></a>
+</div>
+<div class="shortcuts"><span><svg class="icon" aria-hidden="true"><use href="#ic-pin"/></svg> Aydın, Türkiye</span><a class="link" href="https://linkedin.com/in/egeberkcinar" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a><a class="link" href="https://github.com/e1berk" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a><a href="mailto:cinaregeberk00@gmail.com" class="link"><span data-en="Email">E-posta</span> <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a></div>
+</div>
+<figure data-image="portrait-hero"><figcaption>portrait-hero.webp</figcaption></figure>
+</div>
+</section>
+<section class="wrap strip">
+<div class="line"><h2 id="institutions"><span data-en="Programs and institutions">Programlar ve kurumlar</span></h2><i></i><div class="arrows js"><button aria-label="Önceki kurumlar" data-label="prev"><svg class="icon" aria-hidden="true"><use href="#ic-down"/></svg></button><button aria-label="Sonraki kurumlar" data-label="next"><svg class="icon" aria-hidden="true"><use href="#ic-down"/></svg></button></div></div>
+<div class="logos" role="group" aria-labelledby="institutions" tabindex="0">
+<span class="word" data-logo="teknopark-istanbul-hasat">Teknopark İstanbul</span><span class="word" data-logo="samsung-sft">Samsung Solve for Tomorrow</span><span class="word" data-logo="teknofest">TEKNOFEST</span><span class="word" data-logo="iac-2026">IAC 2026</span><span class="word" data-logo="rospin">ROSPIN</span><span class="word" data-logo="adu-tto">ADÜ TTO</span><span class="word" data-logo="gdg-adu">GDG on Campus ADÜ</span><span class="word" data-logo="t3-vakfi">T3 Vakfı</span><span class="word" data-logo="tubitak">TÜBİTAK</span><span class="word" data-logo="tales">TALES</span><span class="word" data-logo="adu">ADÜ</span>
+</div></section>
+<section class="wrap chapter" id="karbonat">
+<div class="over"><span data-en="Founder">Kurucu</span><time><span data-en="2024 – Present">2024 – Günümüz</span></time></div>
+<h2>KarbonAt</h2>
+<div class="split">
+<p class="big"><span data-en="We bring hotel carbon accounting and sustainability reporting into one workflow.">Otellerin karbon hesabını ve sürdürülebilirlik raporlarını tek bir iş akışında birleştiriyoruz.</span></p>
+<div><p><span data-en="I founded KarbonAt in 2024 and lead its development. It is a software-only B2B SaaS platform built on hotel operations data.">KarbonAt’ı 2024’te kurdum ve geliştirme sürecine liderlik ediyorum. Otelin operasyon verileriyle çalışan KarbonAt, %100 yazılım tabanlı bir B2B SaaS platformu.</span></p>
+<div class="actions"><a class="link" href="https://karbonatai.com" target="_blank" rel="noopener noreferrer">karbonatai.com <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a><a class="link" href="https://instagram.com/karbonatai" target="_blank" rel="noopener noreferrer">KarbonAt · @karbonatai <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a></div></div>
+</div>
+<div class="metrics">
+<div><b data-num="pilots">2</b><span data-en="Pilot sites">Pilot saha</span></div>
+<div><div><b data-num="emissions">493+</b> <small><span data-en="t CO₂e">ton CO₂e</span></small></div><span data-en="Reported emissions">Raporlanan emisyon</span></div>
+<div><b data-num="criteria">42</b><span data-en="TGA/GSTC criteria">TGA/GSTC kriteri</span></div>
+</div>
+<h3 class="mid"><span data-en="From hotel data to the guest experience">Otel verisinden misafir deneyimine</span></h3>
+<div class="flow">
+<svg viewBox="0 0 1000 160" aria-hidden="true" class="river"></svg>
+<button aria-pressed="true"><span data-en="Hotel operations data">Otel operasyon verisi</span></button>
+<button aria-pressed="false"><span data-en="Scope 1–3 calculation engine">Scope 1–3 hesaplama motoru</span></button>
+<button aria-pressed="false"><span data-en="Automated TGA &amp; GSTC reporting">Otomatik TGA &amp; GSTC raporlama</span></button>
+<button aria-pressed="false"><span data-en="B2B2C green guest experience &amp; NFC software module">B2B2C yeşil misafir deneyimi &amp; NFC yazılım modülü</span></button>
+</div>
+<div class="details" aria-live="polite">
+<p><span data-en="Daily hotel records provide the underlying data for carbon accounting and sustainability reports.">Otelin günlük faaliyetlerinden gelen kayıtlar, karbon hesabı ve sürdürülebilirlik raporu için ortak veri kaynağını oluşturur.</span></p>
+<p><span data-en="The engine calculates direct emissions, emissions from purchased energy and other indirect value-chain emissions separately.">Motor, doğrudan emisyonları, satın alınan enerjiden kaynaklanan emisyonları ve değer zincirindeki diğer dolaylı emisyonları ayrı ayrı hesaplar.</span></p>
+<p><span data-en="The platform automatically prepares a report from operational records and emissions calculations using 42 TGA/GSTC criteria.">Platform, operasyon kayıtları ve hesaplanan emisyonlardan 42 TGA/GSTC kriterine göre otomatik rapor oluşturur.</span></p>
+<p><span data-en="The NFC software module lets hotels share their sustainability work with guests during their stay.">NFC yazılım modülü, otelin sürdürülebilirlik çalışmalarını konaklama sırasında misafirleriyle paylaşmasını sağlar.</span></p>
+</div>
+<div class="partners"><span class="word" data-logo="tga">TGA</span><span class="word" data-logo="gstc">GSTC</span></div>
+<div class="photos"><div><figure data-image="karbonat-stage"><figcaption>karbonat-stage.webp</figcaption></figure><p><span data-en="Samsung Solve for Tomorrow national final · Feriye, Istanbul">Samsung Solve for Tomorrow Türkiye finali · Feriye, İstanbul</span></p></div>
+<div><figure data-image="hasat2026-solo"><figcaption>hasat2026-solo.webp</figcaption></figure><p id="hasat">HASAT 2026 Zirvesi · 16 Aralık 2026 · Davetli katılımcı</p></div></div>
+<h3 class="mid"><span data-en="Milestones">Kilometre taşları</span></h3>
+<div class="rows milestones"><article class="row"><time>2026</time><h3>Teknopark İstanbul HASAT</h3><p><span data-en="KarbonAt joined the accelerator, which offers 15 months of mentoring and rent support.">KarbonAt, 15 aylık mentorluk ve kira desteği sunan hızlandırma programına kabul edildi.</span></p><span class="word" data-logo="teknopark-istanbul-hasat">Teknopark İstanbul</span></article>
+<article class="row"><time>2026</time><h3>Samsung Solve for Tomorrow</h3><p><span data-en="We reached the top 10 out of 1,223 teams and placed fourth in the national final at Feriye, Istanbul.">1.223 takım arasından ilk 10’a girdik. İstanbul Feriye’deki Türkiye finalinde dördüncü olduk.</span></p><span class="word" data-logo="samsung-sft">Samsung Solve for Tomorrow</span></article>
+<article class="row"><time>2026</time><h3>Pansiyonum Yeşil</h3><p><span data-en="In September I ran sustainability workshops at Aydın and Ortaklar Science High Schools.">Eylül ayında Aydın Fen Lisesi ve Ortaklar Fen Lisesi’nde sürdürülebilirlik atölyeleri düzenledim.</span></p></article>
+<article class="row"><time>2025</time><h3><span data-en="Tourism Technologies">Turizm Teknolojileri</span></h3><p><span data-en="KarbonAt placed 17th in Türkiye in the TEKNOFEST Tourism Technologies competition.">KarbonAt, TEKNOFEST Turizm Teknolojileri Yarışması’nda Türkiye 17.’si oldu.</span></p><span class="word" data-logo="teknofest">TEKNOFEST</span></article>
+</div>
+<div class="incubator"><span class="word" data-logo="adu-tto">ADÜ TTO</span><p><span data-en="KarbonAt is a pre-incubation venture at ADÜ Teknokent / Technology Transfer Office.">KarbonAt, ADÜ Teknokent / Teknoloji Transfer Ofisi ön kuluçka girişimidir.</span></p></div>
+</section>
+<section id="fireguard" class="night">
+<div class="room-cap in" aria-hidden="true"><i></i></div>
+<div class="room-cap out" aria-hidden="true"><i></i></div>
+<div class="wrap chapter">
+<div class="over"><span data-en="Sole Author &amp; Lead Researcher">Tek Yazar ve Baş Araştırmacı</span><time>2025 – 2026</time></div>
+<h2>FireGuard-1</h2>
+<p class="big"><span data-en="Is the model learning wildfire risk or recognizing a place it has seen before?">Model yangın riskini mi öğreniyor, yoksa daha önce gördüğü bir bölgeyi mi tanıyor?</span></p>
+<div class="story"><div class="scene"><div class="tabs"><button aria-pressed="true" aria-controls="step0">Test</button><button aria-pressed="false" aria-controls="step1"><span data-en="Case">Vaka</span></button><button aria-pressed="false" aria-controls="step2"><span data-en="Balance">Denge</span></button><button aria-pressed="false" aria-controls="step3"><span data-en="Time">Zaman</span></button></div><div class="plots"><div class="plot p0"><div class="plothead"><span data-en="Validation strategies">Doğrulama stratejileri</span><small>01 / 04</small></div><div class="strategy choices"><button aria-pressed="true"><span data-en="Date">Tarih</span></button><button aria-pressed="false"><span data-en="Space">Mekân</span></button><button aria-pressed="false"><span data-en="New case">Yeni vaka</span></button></div><div class="reading" aria-live="polite"><div><div class="measure "><div><span data-en="Date-grouped CV · Accuracy">Tarih gruplu CV · Doğruluk</span><b>81.3%</b></div><div class="bar"><i style="--v:0.813"></i></div></div><small>AUC 0.90</small></div><div hidden><div class="measure "><div><span data-en="Pixels · Date-grouped CV">Piksel verisi · Tarih gruplu CV</span><b>0.947</b></div><div class="bar"><i style="--v:0.947"></i></div></div><div class="measure loss"><div><span data-en="Pixels · Spatial blocks">Piksel verisi · Mekânsal bloklama</span><b>0.706</b></div><div class="bar"><i style="--v:0.706"></i></div></div><small>Moran’s I 0.84–0.90</small></div><div hidden><div class="measure loss"><div><span data-en="Unseen case · Accuracy">Yeni vaka · Doğruluk</span><b>50.1%</b></div><div class="bar"><i style="--v:0.501"></i></div></div><small>p = 0.647</small></div></div><p><span data-en="Same model, different tests. Select a strategy to compare results.">Aynı model, farklı test koşulları. Karşılaştırmak için bir strateji seçin.</span></p></div><div class="plot p1"><div class="plothead"><span data-en="Case fingerprint">Vaka parmak izi</span><small>02 / 04</small></div><div class="readout"><b>1.000</b><span data-en="Entity-grouped test · Weather data">Varlık bazında gruplama · Meteoroloji</span></div><div class="measure loss"><div><span data-en="Adding weather data to pixels">Piksel verisine meteoroloji eklendiğinde</span><b>ΔAUC −0.09</b></div><div class="bar"><i style="--v:0.09"></i></div></div><p><span data-en="Weather conditions can identify a case and inflate the score.">Yüksek skor, vakanın kimliğini ele veren hava koşullarından kaynaklanabiliyor.</span></p></div><div class="plot p2"><div class="plothead"><span data-en="Class balance">Sınıf dengesi</span><small>03 / 04</small></div><div class="balance choices"><button aria-pressed="true">99:1</button><button aria-pressed="false">1:1</button></div><div class="compare"><div class="dots" aria-hidden="true"></div><div><small>ECE 0.093</small><strong>~0.96 <i>→</i> ~0.02</strong><span data-en="Expected precision at 0.1% assumed prevalence">%0,1 varsayımsal prevalansta beklenen hassasiyet</span></div></div><p aria-live="polite"><span data-en="1 of 100 dots represents the fire class.">100 noktanın 1’i yangın sınıfında.</span></p></div><div class="plot p3"><div class="plothead"><span data-en="Prediction time">Tahmin anı</span><small>04 / 04</small></div><div class="measure "><div><span data-en="Point-in-time accuracy">Tahmin anındaki verilerle doğruluk</span><b>0.72</b></div><div class="bar"><i style="--v:0.72"></i></div></div><div class="readout"><b>p = 0.435</b><span data-en="Manavgat · Negative control">Manavgat · Negatif kontrol</span></div><p><span data-en="The negative control showed no significant separation.">Negatif kontrolde anlamlı bir ayrım gözlenmedi.</span></p></div></div></div><div class="steps"><article class="step" id="step0"><h3 data-en="One model, two different results.">Aynı model, iki farklı sonuç.</h3><p data-en="Grouping by date gave 81.3% accuracy (AUC 0.90). With pixels alone, spatial blocking brought the score from 0.947 to 0.706. Moran’s I ranged from 0.84 to 0.90. Leaving one fire case out at a time reduced accuracy to 50.1%, statistically indistinguishable from chance (p = 0.647).">Tarihe göre grupladığımda doğruluk %81,3’tü (AUC 0,90). Yalnızca piksel verisiyle skor, mekânsal bloklamada 0,947’den 0,706’ya indi. Moran’s I değerleri 0,84–0,90 aralığındaydı. Her seferinde bir vakayı dışarıda bıraktığımda (Leave-One-Case-Out) doğruluk %50,1’e düştü. Bu sonuç yazı turadan anlamlı biçimde ayrışmadı (p = 0,647).</p><div class="plot p0"><div class="plothead"><span data-en="Validation strategies">Doğrulama stratejileri</span><small>01 / 04</small></div><div class="strategy choices"><button aria-pressed="true"><span data-en="Date">Tarih</span></button><button aria-pressed="false"><span data-en="Space">Mekân</span></button><button aria-pressed="false"><span data-en="New case">Yeni vaka</span></button></div><div class="reading" aria-live="polite"><div><div class="measure "><div><span data-en="Date-grouped CV · Accuracy">Tarih gruplu CV · Doğruluk</span><b>81.3%</b></div><div class="bar"><i style="--v:0.813"></i></div></div><small>AUC 0.90</small></div><div hidden><div class="measure "><div><span data-en="Pixels · Date-grouped CV">Piksel verisi · Tarih gruplu CV</span><b>0.947</b></div><div class="bar"><i style="--v:0.947"></i></div></div><div class="measure loss"><div><span data-en="Pixels · Spatial blocks">Piksel verisi · Mekânsal bloklama</span><b>0.706</b></div><div class="bar"><i style="--v:0.706"></i></div></div><small>Moran’s I 0.84–0.90</small></div><div hidden><div class="measure loss"><div><span data-en="Unseen case · Accuracy">Yeni vaka · Doğruluk</span><b>50.1%</b></div><div class="bar"><i style="--v:0.501"></i></div></div><small>p = 0.647</small></div></div><p><span data-en="Same model, different tests. Select a strategy to compare results.">Aynı model, farklı test koşulları. Karşılaştırmak için bir strateji seçin.</span></p></div></article>
+<article class="step" id="step1"><h3 data-en="Weather gives the case away.">Hava durumu vakayı ele veriyor.</h3><p data-en="I assembled 40,644 pixel-by-date samples with 20 features from 26 Mediterranean and Balkan fires in 2019–2024. I combined Sentinel-2, Sentinel-3, MODIS, SRTM and ERA5-Land in Google Earth Engine. Weather alone scored 1.000 on the entity-grouped test. Adding weather to pixel data lowered AUC by 0.09.">2019–2024 arasında Akdeniz ve Balkanlar’daki 26 yangından 40.644 piksel-tarih örneği ve 20 özellik derledim. Google Earth Engine’de Sentinel-2, Sentinel-3, MODIS, SRTM ve ERA5-Land verilerini birleştirdim. Varlık bazlı testte (entity-grouped) meteoroloji skoru 1,000’a çıktı. Piksel verisine meteorolojiyi eklediğimde ise AUC 0,09 azaldı.</p><div class="plot p1"><div class="plothead"><span data-en="Case fingerprint">Vaka parmak izi</span><small>02 / 04</small></div><div class="readout"><b>1.000</b><span data-en="Entity-grouped test · Weather data">Varlık bazında gruplama · Meteoroloji</span></div><div class="measure loss"><div><span data-en="Adding weather data to pixels">Piksel verisine meteoroloji eklendiğinde</span><b>ΔAUC −0.09</b></div><div class="bar"><i style="--v:0.09"></i></div></div><p><span data-en="Weather conditions can identify a case and inflate the score.">Yüksek skor, vakanın kimliğini ele veren hava koşullarından kaynaklanabiliyor.</span></p></div></article>
+<article class="step" id="step2"><h3 data-en="How rare is a fire?">Yangın ne kadar seyrek?</h3><p data-en="At 99:1, a model that always predicts “no fire” can look accurate. I balanced the classes 1:1 to limit that effect. Expected calibration error (ECE) was 0.093. At an assumed fire prevalence of 0.1%, expected precision dropped from about 0.96 to 0.02.">99:1 dağılımda her örneğe “yangın yok” diyen bir model yüksek doğruluk elde edebilir. Bu etkiyi sınırlamak için sınıfları 1:1 dengeledim. Kalibrasyon hatası (ECE) 0,093’tü. Yangın oranını %0,1 varsaydığımda beklenen hassasiyet yaklaşık 0,96’dan 0,02’ye düştü.</p><div class="plot p2"><div class="plothead"><span data-en="Class balance">Sınıf dengesi</span><small>03 / 04</small></div><div class="balance choices"><button aria-pressed="true">99:1</button><button aria-pressed="false">1:1</button></div><div class="compare"><div class="dots" aria-hidden="true"></div><div><small>ECE 0.093</small><strong>~0.96 <i>→</i> ~0.02</strong><span data-en="Expected precision at 0.1% assumed prevalence">%0,1 varsayımsal prevalansta beklenen hassasiyet</span></div></div><p aria-live="polite"><span data-en="1 of 100 dots represents the fire class.">100 noktanın 1’i yangın sınıfında.</span></p></div></article>
+<article class="step" id="step3"><h3 data-en="What could we have known that day?">O gün neyi bilebilirdik?</h3><p data-en="I rebuilt the analysis using only data available at prediction time. Accuracy was 0.72. The Manavgat negative control showed no significant separation (p = 0.435). These findings highlight the need to hold out entire regions when testing geographic transfer.">Analizi tahmin anında erişilebilen verilerle yeniden kurduğumda (point-in-time) doğruluk 0,72 oldu. Manavgat negatif kontrolünde anlamlı bir ayrım bulamadım (p = 0,435). Bu sonuçlar, yeni bir bölgeye geçmeden önce modeli o bölgeden bağımsız bir testte sınamanın önemini gösteriyor.</p><div class="plot p3"><div class="plothead"><span data-en="Prediction time">Tahmin anı</span><small>04 / 04</small></div><div class="measure "><div><span data-en="Point-in-time accuracy">Tahmin anındaki verilerle doğruluk</span><b>0.72</b></div><div class="bar"><i style="--v:0.72"></i></div></div><div class="readout"><b>p = 0.435</b><span data-en="Manavgat · Negative control">Manavgat · Negatif kontrol</span></div><p><span data-en="The negative control showed no significant separation.">Negatif kontrolde anlamlı bir ayrım gözlenmedi.</span></p></div></article>
+</div></div>
+<article class="paper">
+<div>
+<div class="partners"><span class="word" data-logo="iac-2026">IAC 2026</span><span class="word" data-logo="t3-vakfi">T3 Vakfı</span></div>
+<h3 lang="en">Can pre-fire wildfire risk signals transfer across dates and geography? A leakage-aware evaluation of multi-source satellite and meteorological data for early warning</h3>
+<p><span data-en="I presented my single-author paper in Hall 28 on 6 October 2026 at the 77th International Astronautical Congress, held in Antalya on 5–9 October 2026. The T3 Foundation’s Young Researcher Support Program supported this work.">Tek yazarlı makalemi 77. Uluslararası Uzay Kongresi’nde 6 Ekim 2026’da Hall 28’de sözlü olarak sundum. Kongre 5–9 Ekim 2026’da Antalya’da düzenlendi. Çalışmamı T3 Vakfı Genç Araştırmacı Destek Programı destekledi.</span></p>
+<small>IAC-26,B4,9-GTS.5,11,x114716 · Scopus &amp; EI Compendex</small>
+<div class="actions"><button class="primary js" data-pdf="view"><svg class="icon" aria-hidden="true"><use href="#ic-doc"/></svg> <span data-en="View PDF">PDF’i görüntüle</span></button><button class="link js" data-pdf="save"><span data-en="Download PDF">PDF İndir</span> <svg class="icon" aria-hidden="true"><use href="#ic-down"/></svg></button><a class="link" href="https://github.com/e1berk/fireguard-1" target="_blank" rel="noopener noreferrer"><span data-en="GitHub repository">GitHub Deposu</span> <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a></div></div>
+<figure data-image="iac2026-stage"><figcaption>iac2026-stage.webp</figcaption></figure>
+</article>
+</div></section>
+<section class="chapter wrap" id="journey"><h2><span data-en="Journey">Yolculuk</span></h2><div class="rows journey"><article class="row"><time>2022</time><h3><span data-en="Ortaklar Science High School">Ortaklar Fen Lisesi</span></h3><p><span data-en="I attended from 2022 to 2026 and graduated with a GPA of 98.5/100.">2022–2026 yılları arasında okuduğum liseden 98,5/100 ortalamayla mezun oldum.</span></p></article>
+<article class="row"><time>2024</time><h3>KarbonAt</h3><p><span data-en="I began working on sustainability reporting for hotels.">Otellerin sürdürülebilirlik raporlaması üzerine çalışmaya başladım.</span></p><span class="word" data-logo="karbonat">KarbonAt</span></article>
+<article class="row"><time>2025</time><h3>FireGuard-1</h3><p><span data-en="I began studying whether pre-fire risk signals transfer across dates and regions.">Yangın öncesi risk sinyallerinin farklı tarih ve bölgelere aktarımını araştırmaya başladım.</span></p><span class="word" data-logo="fireguard1">FireGuard-1</span></article>
+<article class="row"><time>2026</time><h3><span data-en="Aydın Adnan Menderes University">Aydın Adnan Menderes Üniversitesi</span></h3><p><span data-en="I’m in the preparatory year of the computer engineering bachelor’s program (2026–present).">Bilgisayar Mühendisliği lisans programında hazırlık öğrencisiyim (2026–günümüz).</span></p><span class="word" data-logo="adu">ADÜ</span></article>
+</div></section>
+<section class="chapter wrap" id="community"><h2><span data-en="Community">Topluluk</span></h2><div class="rows community"><article class="row"><time>2026</time><h3>ROSPIN</h3><p><span data-en="I gave one invited online lecture, “Machine Learning for Prediction with Satellite Data,” as part of the 40-session international Satellite Data Processing Masterclass.">40 oturumluk uluslararası Satellite Data Processing Masterclass programında “Machine Learning for Prediction with Satellite Data” başlıklı bir davetli teknik ders verdim. Ders çevrimiçi gerçekleşti.</span></p><span class="word" data-logo="rospin">ROSPIN</span></article>
+<article class="row"><time>2026 –</time><h3>GDG on Campus ADÜ</h3><p><span data-en="I help organize hackathons and speaker events, along with n8n automation and Git 101 workshops at ADÜ’s National Technology Workshop.">Organizasyon ekibinde hackathon ve konuşmacı etkinlikleri düzenliyorum. ADÜ Milli Teknoloji Atölyesi’nde n8n otomasyonu ve Git 101 atölyeleri hazırlıyorum.</span></p><span class="word" data-logo="gdg-adu">GDG on Campus ADÜ</span></article>
+<article class="row"><time>2025 –</time><h3>VisionUp!</h3><p><span data-en="I founded VisionUp!, a community for young people interested in innovation and entrepreneurship.">İnovasyon ve girişimcilikle ilgilenen gençleri bir araya getiren VisionUp! topluluğunu kurdum.</span></p><span class="word" data-logo="visionup">VisionUp!</span></article>
+<article class="row"><time>2022 – 2024</time><h3>Leadership Academy</h3><p><span data-en="As president, I led a team of 12 that reached over 250 students. We organized a Women’s Day Business Summit with eight professionals, seven career talks, workshops and visits.">Başkanlığımda 12 kişilik ekibimiz 250’den fazla öğrenciye ulaştı. Sekiz profesyonelle Kadınlar Günü İş Zirvesi, yedi kariyer söyleşisi, atölyeler ve geziler düzenledik.</span></p></article>
+<article class="row"><h3><span data-en="T3 Foundation">T3 Vakfı</span></h3><p><span data-en="I volunteer with the foundation.">Gönüllü olarak görev alıyorum.</span></p><span class="word" data-logo="t3-vakfi">T3 Vakfı</span></article>
+</div>
+<h3 class="mid"><span data-en="Culture, conferences and awards">Kültür, konferanslar ve ödüller</span></h3><div class="rows culture"><article class="row"><time>2024 – 2025</time><h3><span data-en="Turkish epics">Türk destanları</span></h3><p><span data-en="I studied style, archetypes and narrative structure in the Epic of Manas and the Epic of Satuk Buğra Han.">Manas Destanı ile Satuk Buğra Han Destanı’nı üslup, arketipler ve anlatı çerçevesi açısından inceledim.</span></p></article>
+<article class="row"><time>2024</time><h3><span data-en="4th International Natural Science Research Projects Student Conference">4. Uluslararası Doğa Bilimleri Araştırma Projeleri Öğrenci Konferansı</span></h3><p><span data-en="I presented my TÜBİTAK 2204-A paper “The Ancient Turkish Belief Shamanism and Its Influence on Modern Turkish Culture.”">TÜBİTAK 2204-A kapsamında “The Ancient Turkish Belief Shamanism and Its Influence on Modern Turkish Culture” başlıklı bildirimi sundum.</span></p><span class="word" data-logo="tubitak">TÜBİTAK</span></article>
+<article class="row"><time>2024 – 2025</time><h3>Model United Nations</h3><p><span data-en="Best Delegate and Outstanding Delegate awards · MUNAAS24, DaytMUN24, MUNAAS25, TRMUN25.">En İyi Delege ve Üstün Delege ödülleri · MUNAAS24, DaytMUN24, MUNAAS25, TRMUN25.</span></p></article>
+<article class="row"><time>2022</time><h3><span data-en="TALES Science Olympiad">TALES Bilim Olimpiyatları</span></h3><p><span data-en="8th in Türkiye (top 10).">Türkiye 8.’si (ilk 10).</span></p><span class="word" data-logo="tales">TALES</span></article>
+</div>
+</section>
+<section class="chapter wrap" id="tools"><h2><span data-en="Toolkit">Araç seti</span></h2><div class="rows tools"><article class="row"><h3><span data-en="AI and automation">Yapay zekâ ve otomasyon</span></h3><p><span data-en="Agentic AI workflows · Gemini API · OpenAI API · Ollama · OpenCode · DeepSeek · Nemotron · n8n">Agentic AI iş akışları · Gemini API · OpenAI API · Ollama · OpenCode · DeepSeek · Nemotron · n8n</span></p></article>
+<article class="row"><h3><span data-en="Product and infrastructure">Ürün ve altyapı</span></h3><p><span data-en="Systems architecture · React · TypeScript · Streamlit · Supabase · Cloudflare Workers · Vercel · LaTeX">Sistem mimarisi · React · TypeScript · Streamlit · Supabase · Cloudflare Workers · Vercel · LaTeX</span></p></article>
+<article class="row"><h3><span data-en="Data and machine learning">Veri ve makine öğrenmesi</span></h3><p><span data-en="Python · Random Forest · XGBoost · LightGBM · CatBoost · Logistic Regression · Data science and analysis">Python · Random Forest · XGBoost · LightGBM · CatBoost · Logistic Regression · Veri bilimi ve analizi</span></p></article>
+<article class="row"><h3><span data-en="Earth observation (EO)">Yer gözlem (EO)</span></h3><p>Sentinel-2 · Sentinel-3 · MODIS · SRTM · ERA5-Land · Google Earth Engine</p></article>
+<article class="row"><h3><span data-en="Business and research">İş ve araştırma</span></h3><p><span data-en="R&amp;D management · Product strategy · Business development · Public speaking · Pitching">Ar-Ge yönetimi · Ürün stratejisi · İş geliştirme · Topluluk önünde konuşma · Pitching</span></p></article>
+<article class="row"><h3><span data-en="Languages">Diller</span></h3><p><span data-en="Turkish (native) · English (C1)">Türkçe (anadil) · İngilizce (C1)</span></p></article>
+</div></section>
+</main>
+<footer class="wrap chapter" id="contact">
+<h2><span data-en="Let’s talk">Konuşalım</span><i>.</i></h2>
+<div class="split">
+<div><p><span data-en="Get in touch to pilot KarbonAt at your hotel, discuss investment and collaborations, or ask about FireGuard-1.">KarbonAt’ı otelinizde denemek, yatırım ve iş birliği fırsatlarını konuşmak ya da FireGuard-1 hakkında soru sormak için bana ulaşabilirsiniz.</span></p>
+<div class="emails">
+<div><a href="mailto:cinaregeberk00@gmail.com" class="link">cinaregeberk00@gmail.com</a><button class="copy" data-label="personal" aria-label="Kişisel e-postayı kopyala"><svg class="icon" aria-hidden="true"><use href="#ic-copy"/></svg></button></div>
+<div><a href="mailto:berk@karbonatai.com" class="link">berk@karbonatai.com</a><button class="copy" data-label="venture" aria-label="KarbonAt e-postasını kopyala"><svg class="icon" aria-hidden="true"><use href="#ic-copy"/></svg></button></div>
+<a href="tel:+905050934509" class="link">+90 505 093 4509</a></div><p role="status" id="toast"></p></div>
+<div class="social"><a class="link" href="https://linkedin.com/in/egeberkcinar" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a><a class="link" href="https://github.com/e1berk" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a><a class="link" href="https://github.com/e1berk/fireguard-1" target="_blank" rel="noopener noreferrer">FireGuard-1 · GitHub <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a><a class="link" href="https://karbonatai.com" target="_blank" rel="noopener noreferrer">karbonatai.com <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a><a class="link" href="https://instagram.com/karbonatai" target="_blank" rel="noopener noreferrer">KarbonAt Instagram · @karbonatai <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a><a class="link" href="https://linktr.ee/egeberkcinar" target="_blank" rel="noopener noreferrer">Linktree <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a></div>
+</div>
+<div class="end"><span>Ege Berk Çınar · Aydın, Türkiye</span><a class="link" href="#home"><span data-en="Back to top">Başa dön</span> <svg class="icon" aria-hidden="true"><use href="#ic-down"/></svg></a></div>
+</footer>
+<dialog class="night" aria-labelledby="pdfTitle">
+<div class="line"><h2 id="pdfTitle">FireGuard-1 · IAC 2026</h2><button class="close" aria-label="Kapat" data-label="close" autofocus><svg class="icon" aria-hidden="true"><use href="#ic-close"/></svg></button></div>
+<div id="viewer"><p role="status"></p></div>
+<div class="actions"><button class="primary" data-pdf="save"><span data-en="Download PDF">PDF İndir</span> <svg class="icon" aria-hidden="true"><use href="#ic-down"/></svg></button>
+<a class="link direct" target="_blank" rel="noopener noreferrer" hidden><span data-en="Open in new tab">Ayrı sekmede aç</span> <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a>
+<label class="link"><span data-en="Choose a local PDF">Yerel PDF seç</span><input type="file" accept="application/pdf,.pdf"></label>
+<a class="link" href="https://github.com/e1berk/fireguard-1" target="_blank" rel="noopener noreferrer"><span data-en="GitHub repository">GitHub Deposu</span> <svg class="icon" aria-hidden="true"><use href="#ic-ne"/></svg></a></div>
+</dialog>
+<script>
+"use strict";
+const $=(s,el=document)=>el.querySelector(s),all=(s,el=document)=>Array.from(el.querySelectorAll(s));
+const motion=matchMedia('(prefers-reduced-motion:reduce)'),wide=matchMedia('(min-width:768px)'),fine=matchMedia('(hover:hover) and (pointer:fine)');
+const clamp=x=>Math.min(1,Math.max(0,x));
+// One geometry layout for both renderers. Duplicate the seam so its phase never wraps inside a triangle.
+function knotMesh(steps,sides){
+ const stride=7,row=sides+1,tau=2*Math.PI,a=-.39,ca=Math.cos(a),sa=Math.sin(a);
+ const vertices=new Float32Array((steps+1)*row*stride),indices=new Uint16Array(steps*sides*6);
+ const {sin,cos,hypot}=Math;
+ function ring(i){
+  const t=i*tau/steps,x=sin(t)+2*sin(2*t),y=cos(t)-2*cos(2*t);
+  const px=x*ca-y*sa,py=x*sa+y*ca,pz=-1.15*sin(3*t),s=.86+.1*cos(3*t+.8);
+  const dx=cos(t)+4*cos(2*t),dy=-sin(t)+4*sin(2*t),dz=-3.45*cos(3*t);
+  const length=hypot(dx,dy,dz),ax=(dx*ca-dy*sa)/length,ay=(dx*sa+dy*ca)/length,az=dz/length;
+  const xy=hypot(ax,ay),ux=ay/xy,uy=-ax/xy,vx=-az*uy,vy=az*ux,vz=ax*uy-ay*ux;
+  let k=i*row*stride,h=i*sides*6;
+  for(let j=0;j<=sides;j++){
+   const w=tau*j/sides,c=cos(w),d=sin(w),nx=ux*c+vx*d,ny=uy*c+vy*d,nz=vz*d;
+   vertices[k++]=px+s*nx;vertices[k++]=py+s*ny;vertices[k++]=pz+s*nz;
+   vertices[k++]=nx;vertices[k++]=ny;vertices[k++]=nz;vertices[k++]=w+t;
+   if(i===steps||j===sides)continue;
+   const p=i*row+j;
+   indices[h++]=p;indices[h++]=p+1;indices[h++]=p+row+1;
+   indices[h++]=p;indices[h++]=p+row+1;indices[h++]=p+row
+  }
+ }
+ return {vertices,indices,ring}
+}
+const glassVertex=`
+attribute vec3 position;
+attribute vec3 normal;
+attribute float phase;
+varying highp vec3 vNormal;
+varying highp float vW, vZ;
+void main(){
+ vNormal=normal;
+ vW=phase;
+ vZ=position.z;
+ gl_Position=vec4(position.x*0.25,0.026-position.y*0.25,-position.z*0.4,1.0);
+}`;
+const glassFragment=`
+precision highp float;
+varying highp vec3 vNormal;
+varying highp float vW, vZ;
+vec3 tint(float val){
+ float f=clamp(val,0.0,1.0)*6.0;
+ vec3 a=vec3(33.,14.,107.),b=vec3(68.,36.,199.),c=vec3(115.,77.,239.);
+ vec3 d=vec3(158.,133.,250.),e=vec3(201.,188.,249.),g=vec3(232.,226.,252.),h=vec3(249.,246.,253.);
+ if(f<1.)return mix(a,b,f);
+ if(f<2.)return mix(b,c,f-1.);
+ if(f<3.)return mix(c,d,f-2.);
+ if(f<4.)return mix(d,e,f-3.);
+ if(f<5.)return mix(e,g,f-4.);
+ return mix(g,h,f-5.);
+}
+void main(){
+ float Z=abs(vNormal.z);
+ float rib=cos(57.0*vW);
+ float light=-0.45*vNormal.x-0.71*vNormal.y+0.51*Z;
+ float edge=pow(max(0.0,1.0-Z),3.0);
+ float glint=pow(max(0.0,1.0-abs(light-0.48)*2.1),4.0);
+ float value=0.25+0.24*light+0.138*vZ+0.14*sin(vW*5.0)+0.11*vNormal.x
+  +0.46*edge+0.33*glint+0.105*rib+0.125*pow(max(0.0,rib),5.0)+0.07*sin(11.0*vW);
+ vec3 rgb=tint(value);
+ gl_FragColor=vec4(rgb/255.0,249.0/255.0);
+}`;
+function encodeKnot(canvas){
+ return new Promise((resolve,reject)=>{
+  function png(){
+   try{
+    const url=canvas.toDataURL('image/png');
+    if(!url.startsWith('data:image/png'))throw Error('PNG');
+    resolve(url)
+   }catch(err){reject(err)}
+  }
+  if(!canvas.toBlob){png();return}
+  try{
+   canvas.toBlob(blob=>{
+    if(!blob?.size||blob.type!=='image/webp'){png();return}
+    try{resolve(URL.createObjectURL(blob))}catch{png()}
+   },'image/webp',0.92)
+  }catch{png()}
+ })
+}
+async function renderGlass(){
+ const tempCanvas=document.createElement('canvas');
+ tempCanvas.width=tempCanvas.height=768;
+ const gl=tempCanvas.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:false,preserveDrawingBuffer:true,depth:true});
+ if(!gl)throw Error('WebGL');
+ let program=null,vertexBuffer=null,elementBuffer=null;
+ const shaders=[];
+ function compile(type,source){
+  const shader=gl.createShader(type);shaders.push(shader);
+  gl.shaderSource(shader,source);gl.compileShader(shader);return shader
+ }
+ try{
+  program=gl.createProgram();
+  gl.attachShader(program,compile(gl.VERTEX_SHADER,glassVertex));
+  gl.attachShader(program,compile(gl.FRAGMENT_SHADER,glassFragment));
+  gl.linkProgram(program);
+  const mesh=knotMesh(180,56);
+  for(let i=0;i<=180;i++)mesh.ring(i);
+  if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error('Shader');
+  gl.useProgram(program);
+  vertexBuffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vertexBuffer);
+  gl.bufferData(gl.ARRAY_BUFFER,mesh.vertices,gl.STATIC_DRAW);
+  elementBuffer=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,elementBuffer);
+  gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,mesh.indices,gl.STATIC_DRAW);
+  for(const [name,size,offset] of [['position',3,0],['normal',3,12],['phase',1,24]]){
+   const loc=gl.getAttribLocation(program,name);
+   gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,size,gl.FLOAT,false,28,offset)
+  }
+  gl.viewport(0,0,768,768);
+  gl.clearColor(0,0,0,0);gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);
+  gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.drawElements(gl.TRIANGLES,mesh.indices.length,gl.UNSIGNED_SHORT,0);
+  if(gl.isContextLost()||gl.getError()!==gl.NO_ERROR)throw Error('Render');
+  const url=await encodeKnot(tempCanvas);
+  if(gl.isContextLost()){releaseUrl(url);throw Error('Context lost')}
+  return url
+ }finally{
+  gl.useProgram(null);
+  gl.deleteBuffer(vertexBuffer);gl.deleteBuffer(elementBuffer);gl.deleteProgram(program);
+  for(const shader of shaders)gl.deleteShader(shader);
+  gl.getExtension('WEBGL_lose_context')?.loseContext();
+  tempCanvas.width=tempCanvas.height=0
+ }
+}
+// The CPU path yields during geometry generation and rasterization, with no allocations per pixel.
+async function renderSlices(){
+ const N=560,steps=200,sides=64;
+ const canvas=document.createElement('canvas');canvas.width=canvas.height=N;
+ const ctx=canvas.getContext('2d'),mesh=knotMesh(steps,sides),v=mesh.vertices,ix=mesh.indices;
+ let pixels=ctx.createImageData(N,N),data=pixels.data,depth=new Float32Array(N*N).fill(-10);
+ const stops=[33,14,107,68,36,199,115,77,239,158,133,250,201,188,249,232,226,252,249,246,253];
+ const ramp=new Uint8ClampedArray(3072),{min,max,abs,sin,cos}=Math;
+ for(let i=0;i<1024;i++){
+  const f=i*6/1023,k=min(5,f|0);
+  for(let j=0;j<3;j++){
+   const p=3*k+j;ramp[3*i+j]=stops[p]+(stops[p+3]-stops[p])*(f-k)
+  }
+ }
+ function tri(a,b,c){
+  const x0=v[a],y0=v[a+1],dx=v[b]-x0,dy=v[b+1]-y0,ex=v[c]-x0,ey=v[c+1]-y0,det=dx*ey-dy*ex;
+  if(det<=0)return;
+  const l=max(0,min(x0,v[b],v[c])|0),r=min(N-1,max(x0,v[b],v[c])|0);
+  const top=max(0,min(y0,v[b+1],v[c+1])|0),end=min(N-1,max(y0,v[b+1],v[c+1])|0);
+  for(let y=top;y<=end;y++)for(let x=l;x<=r;x++){
+   const h=x+.5-x0,k=y+.5-y0,p=(h*ey-k*ex)/det,q=(k*dx-h*dy)/det,m=1-p-q;
+   if(p<0||q<0||m<0)continue;
+   const z=m*v[a+2]+p*v[b+2]+q*v[c+2],idx=y*N+x;
+   if(z<depth[idx])continue;
+   depth[idx]=z;
+   const X=m*v[a+3]+p*v[b+3]+q*v[c+3],Y=m*v[a+4]+p*v[b+4]+q*v[c+4];
+   const Z=abs(m*v[a+5]+p*v[b+5]+q*v[c+5]),w=m*v[a+6]+p*v[b+6]+q*v[c+6];
+   const rib=cos(57*w),light=-.45*X-.71*Y+.51*Z;
+   const e=max(0,1-Z),g=max(0,1-abs(light-.48)*2.1),f=max(0,rib);
+   const value=.25+.24*light+.138*z+.14*sin(w*5)+.11*X+.46*e*e*e+.33*g*g*g*g+.105*rib+.125*f*f*f*f*f+.07*sin(11*w);
+   const o=idx*4,j=3*min(1023,max(0,value*1023|0));
+   data[o]=ramp[j];data[o+1]=ramp[j+1];data[o+2]=ramp[j+2];data[o+3]=249
+  }
+ }
+ try{
+  await new Promise((resolve,reject)=>{
+   let i=0,j=0;
+   function slice(){
+    try{
+     const until=performance.now()+9;
+     while(i<=steps){
+      mesh.ring(i);
+      const end=(i+1)*(sides+1)*7;
+      for(let p=i*(sides+1)*7;p<end;p+=7){
+       v[p]=N*(.5+.125*v[p]);v[p+1]=N*(.487+.125*v[p+1])
+      }
+      i++;if(performance.now()>=until){requestAnimationFrame(slice);return}
+     }
+     while(j<ix.length){
+      const end=min(j+48,ix.length);
+      for(;j<end;j+=3)tri(ix[j]*7,ix[j+1]*7,ix[j+2]*7);
+      if(performance.now()>=until){requestAnimationFrame(slice);return}
+     }
+     resolve()
+    }catch(err){reject(err)}
+   }
+   requestAnimationFrame(slice)
+  });
+  depth=null;ctx.putImageData(pixels,0,0);data=pixels=null;
+  return await encodeKnot(canvas)
+ }finally{
+  depth=data=pixels=null;canvas.width=canvas.height=0
+ }
+}
+function releaseUrl(url){if(url?.startsWith('blob:'))URL.revokeObjectURL(url)}
+let knotUrl='',knotJob;
+async function sculpture(){
+ if(CONFIG.knotPath){
+  try{const image=new Image();image.src=CONFIG.knotPath;await image.decode();return image.src}catch{}
+ }
+ try{return await renderGlass()}catch{return renderSlices()}
+}
+window.addEventListener('pagehide',e=>{if(!e.persisted)releaseUrl(knotUrl)});
+function grain(){
+ const tile=document.createElement('canvas');tile.width=tile.height=128;
+ const ctx=tile.getContext('2d');if(!ctx)return;
+ const frame=ctx.createImageData(128,128),d=frame.data;
+ for(let i=0;i<d.length;i+=4){
+  const n=20+Math.random()*207;
+  d[i]=n+4;d[i+1]=n;d[i+2]=n+16;d[i+3]=255
+ }
+ ctx.putImageData(frame,0,0);
+ document.body.style.setProperty('--grain','url("'+tile.toDataURL('image/png')+'")');
+ tile.width=tile.height=0
+}
+function silk(){
+ const canvas=$('#canvas'),ctx=canvas.getContext('2d');
+ if(!ctx)return;
+ let width=0,height=0,raf=0,mouse=-900,pos=-900;
+ const bend=new Float32Array(73);
+ function draw(time){
+  raf=0;
+  if(!width||!height||document.hidden||scrollY>innerHeight)return;
+  ctx.clearRect(0,0,width,height);
+  const t=motion.matches?0:time*.00025,start=width<760?-.09:.2;
+  pos=motion.matches?-900:pos+(mouse-pos)*.068;
+  for(let j=0;j<=72;j++){
+   const x=width*(start+j/72*(1-start));
+   bend[j]=pos<0?0:23*Math.exp(-(((x-pos)/138)**2))
+  }
+  for(let i=0;i<26;i++){
+   const a=i/25,pull=Math.sin(2.8*a);ctx.beginPath();
+   for(let j=0;j<=72;j++){
+    const u=j/72,x=width*(start+u*(1-start));
+    const y=height*((width<760?.89:.79)+.12*a-.55*u+.17*Math.sin(5.8*u+a*1.85+t)+.05*Math.cos(10*u-a+t*.7))-bend[j]*pull;
+    if(j)ctx.lineTo(x,y);else ctx.moveTo(x,y)
+   }
+   ctx.strokeStyle='rgba(129,105,189,'+(.12+.47*Math.sin(Math.PI*a))+')';ctx.lineWidth=.78;ctx.stroke()
+  }
+  if(!motion.matches)run()
+ }
+ function run(){
+  if(document.hidden||scrollY>innerHeight){cancelAnimationFrame(raf);raf=0;return}
+  if(!raf&&!motion.matches)raf=requestAnimationFrame(draw)
+ }
+ function size(){
+  const w=canvas.clientWidth,h=canvas.clientHeight;
+  if(!w||!h)return;
+  if(width&&Math.abs(w-width)<2&&Math.abs(h-height)<80)return;
+  const d=Math.min(devicePixelRatio||1,1.25);
+  width=w;height=h;canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);
+  ctx.setTransform(d,0,0,d,0,0);
+  cancelAnimationFrame(raf);raf=0;
+  if(motion.matches)draw(0);else run()
+ }
+ addEventListener('resize',size);addEventListener('scroll',run,{passive:true});
+ if('ResizeObserver' in window)new ResizeObserver(size).observe(canvas);
+ document.addEventListener('visibilitychange',run);
+ motion.addEventListener('change',()=>{cancelAnimationFrame(raf);raf=0;draw(0)});
+ if(fine.matches){
+  document.addEventListener('pointermove',e=>{mouse=e.clientX},{passive:true});
+  document.addEventListener('pointerleave',()=>mouse=-900)
+ }
+ size()
+}
+
+let lang=0;
+const L={
+ menu:['Ana menü','Main menu'],open:['Menüyü aç','Open menu'],shut:['Menüyü kapat','Close menu'],
+ prev:['Önceki kurumlar','Previous institutions'],next:['Sonraki kurumlar','Next institutions'],
+ personal:['Kişisel e-postayı kopyala','Copy personal email'],venture:['KarbonAt e-postasını kopyala','Copy KarbonAt email'],
+ close:['Kapat','Close'],copied:['Kopyalandı','Copied'],copyHelp:['Adres seçildi. Ctrl+C veya ⌘C ile kopyalayın.','Address selected. Press Ctrl+C or ⌘C to copy.'],
+ title:[document.title,'Ege Berk Çınar — Founder and AI Researcher'],
+ desc:[$('meta[name="description"]').content,'Entrepreneurship, research and community work by Ege Berk Çınar, founder of KarbonAt and sole author of FireGuard-1.'],
+ participant:['Davetli katılımcı','Invited participant'],speaker:['Davetli konuşmacı','Invited speaker'],
+ hasat:['HASAT 2026 Zirvesi · 16 Aralık 2026','HASAT 2026 Summit · 16 December 2026'],
+ single:['100 noktanın 1’i yangın sınıfında.','1 of 100 dots represents the fire class.'],
+ equal:['100 noktanın 50’si yangın sınıfında.','50 of 100 dots represent the fire class.'],
+ wait:['Makale açılıyor…','Opening paper…'],pdf:['FireGuard-1 makalesi','FireGuard-1 paper'],
+ local:['Tarayıcı yerel dosyalara erişimi sınırlayabilir. Makaleyi cihazınızdan seçebilir veya GitHub’da inceleyebilirsiniz.','Browsers can restrict local files. Choose the paper from your device or explore the research on GitHub.'],
+ missing:['Tam metin PDF şu anda mevcut değil. Çalışmayı GitHub’da inceleyebilir veya cihazınızdaki PDF’yi seçebilirsiniz.','The full paper is currently unavailable. Explore the research on GitHub or choose a PDF from your device.'],
+ invalid:['Dosya geçerli bir PDF olarak okunamadı. Başka bir PDF seçin.','The file could not be read as a PDF. Please choose another PDF.'],
+ unsupported:['Tarayıcınız PDF önizlemeyi desteklemiyor. Makaleyi indirebilirsiniz.','This browser does not support PDF preview. You can download the paper.']
+};
+const text=k=>L[k][lang];
+const translations=all('[data-en]').map(el=>[el,[el.textContent,el.dataset.en]]);
+
+if(CONFIG.SITE_URL){
+ const canonical=document.createElement('link');canonical.rel='canonical';canonical.href=CONFIG.SITE_URL;document.head.append(canonical)
+}
+function label(el,k){
+ el.dataset.label=k;el.setAttribute('aria-label',text(k));el.title=text(k)
+}
+function setLanguage(n){
+ lang=n==='en'||n===1?1:0;n=lang;const code=lang?'en':'tr';
+ document.documentElement.lang=code;document.title=text('title');
+ for(const [el,strings] of translations)el.textContent=strings[n];
+ all('meta[property="og:title"],meta[name="twitter:title"]').forEach(el=>el.content=text('title'));
+ all('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach(el=>el.content=text('desc'));
+ $('meta[property="og:locale"]').content=n?'en_US':'tr_TR';
+ all('[data-label]').forEach(el=>label(el,el.dataset.label));
+ all('.controls button').forEach(b=>b.setAttribute('aria-pressed',String(b.lang===code)));
+ all('figure img:not(.knot-art)').forEach(img=>img.alt=CONFIG.images[img.parentElement.dataset.image].alt[n]);
+ $('#hasat').textContent=text('hasat')+' · '+text(CONFIG.karbonat.hasatRole==='speaker'?'speaker':'participant');
+ if(message)$('#toast').textContent=text(message);
+ if(statusKey)setStatus(statusKey);
+ if($('#viewer iframe'))$('#viewer iframe').title=text('pdf');
+ updateBalance();schedule()
+}
+all('.controls button').forEach((b,i)=>b.onclick=()=>setLanguage(i));
+const menu=$('.menu'),menuLinks=$('.menuLinks');
+function expand(yes){
+ menuLinks.classList.toggle('show',yes);
+ menu.setAttribute('aria-expanded',String(yes));label(menu,yes?'shut':'open');
+ $('use',menu).setAttribute('href',yes?'#ic-close':'#ic-menu');
+ $('header').classList.toggle('scrolled',yes||scrollY>12)
+}
+menu.onclick=()=>expand(!menuLinks.classList.contains('show'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target)&&menuLinks.classList.contains('show'))expand(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menuLinks.classList.contains('show')){expand(false);menu.focus()}});
+const rail=$('.logos');
+all('.arrows button').forEach((b,i)=>b.onclick=()=>{
+ const dx=rail.children[1].offsetLeft-rail.children[0].offsetLeft,max=rail.scrollWidth-rail.clientWidth;
+ const to=i&&rail.scrollLeft>=max-3?0:!i&&rail.scrollLeft<3?max:rail.scrollLeft+(i?1:-1)*dx*Math.max(1,Math.round(rail.clientWidth/dx)-1);
+ rail.scrollTo({left:to,behavior:motion.matches?'instant':'smooth'})
+});
+for(const [key,entry] of Object.entries(LOGOS)){
+ if(!entry.available)continue;
+ const hosts=all('[data-logo="'+key+'"]');
+ if(!hosts.length)continue;
+ let ext=entry.ext==='png'?'png':'svg';
+ const img=new Image();img.alt=hosts[0].textContent;
+ img.onload=()=>hosts.forEach(el=>el.replaceChildren(img.cloneNode()));
+ img.onerror=()=>{if(ext==='svg'){ext='png';img.src='./assets/logos/'+key+'.png'}};
+ img.src='./assets/logos/'+key+'.'+ext
+}
+function media(){
+ const figures=all('figure');
+ function fallback(figure){
+  if(figure.classList.contains('ready')||$('.knot-art',figure))return;
+  const art=document.createElement('img');
+  art.className='knot-art';art.alt='';art.setAttribute('aria-hidden','true');art.decoding='async';
+  art.onerror=()=>art.remove();
+  art.src=knotUrl;figure.prepend(art)
+ }
+ function ensureKnot(){
+  if(knotJob)return;
+  knotJob=sculpture().then(url=>{
+   knotUrl=url;
+   figures.forEach(fallback)
+  }).catch(()=>{knotJob=null})
+ }
+ for(const fig of figures){
+  const record=CONFIG.images[fig.dataset.image];
+  if(!record.available){ensureKnot();continue}
+  const img=document.createElement('img');
+  img.loading='lazy';img.decoding='async';img.alt=record.alt[lang];
+  img.onload=()=>fig.classList.add('ready');
+  img.onerror=()=>{
+   img.remove();fig.classList.remove('ready');
+   if(knotUrl)fallback(fig);else ensureKnot()
+  };
+  fig.append(img);img.src=record.path
+ }
+}
+const metricEls=all('[data-num]'),metricValues=metricEls.map(el=>String(CONFIG.karbonat.metrics[el.dataset.num]));
+const metrics=$('.metrics');
+let counted=false,counterWatch,safety;
+function count(t){
+ metricEls.forEach((el,i)=>{
+  const value=metricValues[i].replace(/^\d+/,n=>Math.round(+n*(1-(1-t)**3)));
+  if(el.textContent!==value)el.textContent=value
+ })
+}
+function runCount(){
+ if(counted)return;
+ counted=true;counterWatch?.disconnect();clearTimeout(safety);
+ if(motion.matches||document.hidden){count(1);return}
+ const start=performance.now();
+ let frame=0;
+ const finish=setTimeout(()=>{cancelAnimationFrame(frame);count(1)},1200);
+ function tick(now){
+  const t=motion.matches?1:clamp((now-start)/720);
+  count(t);if(t<1)frame=requestAnimationFrame(tick);else clearTimeout(finish)
+ }
+ frame=requestAnimationFrame(tick)
+}
+function checkCount(){
+ if(counted)return;
+ const rect=metrics.getBoundingClientRect();
+ if(rect.bottom>0&&rect.top<innerHeight)runCount()
+}
+if(motion.matches)runCount();
+else{
+ count(0);
+ if('IntersectionObserver' in window){
+  counterWatch=new IntersectionObserver(items=>{if(items.some(it=>it.isIntersecting))runCount()},{threshold:0.01});
+  counterWatch.observe(metrics)
+ }
+ safety=setTimeout(runCount,1200)
+}
+
+if(fine.matches)all('.primary').forEach(btn=>{
+ btn.addEventListener('pointermove',e=>{
+  if(motion.matches)return;
+  const b=btn.getBoundingClientRect();btn.style.transform='translate('+((e.clientX-b.left)/b.width-.5)*8+'px,'+((e.clientY-b.top)/b.height-.5)*8+'px)'
+ });
+ btn.onpointerleave=()=>btn.style.transform=''
+});
+const river=$('.river'),nodes=all('.flow button'),details=all('.details p');
+let node=0;
+function press(items,n){items.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===n)))}
+function choose(n){
+ node=n;press(nodes,n);
+ all('.branch',river).forEach((path,i)=>path.classList.toggle('active',i===n||i+1===n));
+ all('.node',river).forEach((point,i)=>point.classList.toggle('active',i===n));
+ details.forEach((p,i)=>{p.hidden=i!==n;p.classList.toggle('enter',i===n)})
+}
+let riverLayout='';
+function buildRiver(){
+ const vertical=!wide.matches;
+ const box=river.getBoundingClientRect(),baseW=vertical?56:1000,baseH=vertical?384:160;
+ const w=box.width||baseW,h=box.height||baseH;
+ const layout=[w,h,vertical,motion.matches].join(':');
+ if(layout===riverLayout)return;
+ riverLayout=layout;
+ river.setAttribute('viewBox','0 0 '+w+' '+h);
+ const project=([x,y])=>[x*w/baseW,y*h/baseH];
+ const points=(vertical?[[31,48],[22,144],[32,240],[23,336]]:[[125,83],[375,52],[625,96],[875,53]]).map(project);
+ const handles=vertical?[[55,81,0,110],[49,181,3,204],[58,278,3,301]]:[[214,151,283,-6],[456,108,523,16],[689,152,807,1]];
+ const paths=handles.map(([a,b,c,d],i)=>'M'+points[i]+' C'+project([a,b])+' '+project([c,d])+' '+points[i+1]);
+ river.innerHTML=paths.map((d,i)=>{
+  let packets='';
+  for(let k=0;k<2;k++){
+   const back=i===2&&k===1;
+   packets+='<circle r="4.2" fill="var(--'+(k?'signal-carbon':'violet-light')+')"><animateMotion path="'+d+'" dur="'+(3.6+i*.4)+'s" begin="-'+(k*2+i*.3)+'s" repeatCount="indefinite" '+(back?'keyPoints="1;0" keyTimes="0;1" calcMode="linear"':'')+'/></circle>'
+  }
+  return '<g class="branch"><path d="'+d+'"/>'+(motion.matches?'':packets)+'</g>'
+ }).join('')+points.map(([x,y])=>'<circle class="node" cx="'+x+'" cy="'+y+'" r="7"/>').join('');
+ choose(node)
+}
+nodes.forEach((b,i)=>{
+ b.onclick=()=>choose(i);b.onfocus=()=>choose(i);
+ b.onpointerenter=()=>{if(fine.matches)choose(i)};
+ b.onkeydown=e=>{if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();nodes[(i+(/Left|Up/.test(e.key)?3:1))%4].focus()}}
+});
+buildRiver();wide.addEventListener('change',buildRiver);motion.addEventListener('change',buildRiver);
+if('ResizeObserver' in window)new ResizeObserver(buildRiver).observe(river);
+else addEventListener('resize',buildRiver);
+if('IntersectionObserver' in window && river.pauseAnimations){
+ const riverWatch=new IntersectionObserver(([e])=>e.isIntersecting?river.unpauseAnimations():river.pauseAnimations());
+ riverWatch.observe(river)
+}
+// The sticky scene and the mobile summaries stay in their original DOM positions.
+const panels=all('.plots>.plot'),steps=all('.step'),tabs=all('.tabs button'),lab=$('#fireguard');
+let current=-1,balanced=false,manual=null;
+function stage(n){
+ if(current===n)return;
+ current=n;press(tabs,n);
+ panels.forEach((panel,i)=>{
+  if(i!==n&&panel.contains(document.activeElement))tabs[n].focus({preventScroll:true});
+  panel.inert=i!==n;panel.setAttribute('aria-hidden',String(i!==n));panel.classList.toggle('current',i===n);
+  steps[i].classList.toggle('active',i===n)
+ })
+}
+tabs.forEach((tab,n)=>tab.onclick=()=>{
+ stage(n);manual=n;
+ const b=steps[n].getBoundingClientRect(),h=innerHeight;
+ window.scrollTo({top:scrollY+b.top+b.height*.5-h*.54,behavior:motion.matches?'instant':'smooth'})
+});
+for(const type of ['touchstart','wheel','keydown','pointerdown'])window.addEventListener(type,()=>manual=null,{passive:true});
+all('.strategy').forEach(group=>all('button',group).forEach((b,i)=>b.onclick=()=>{
+ all('.strategy').forEach(row=>{
+  press(all('button',row),i);
+  all('.reading>div',row.parentElement).forEach((cell,j)=>{
+   cell.hidden=j!==i;
+   if(i===j&&!motion.matches)$('i',cell)?.getAnimations().forEach(anim=>{anim.cancel();anim.play()})
+  })
+ })
+}));
+all('.dots').forEach(el=>{for(let i=0;i<100;i++){
+ const dot=document.createElement('i');dot.style.setProperty('--delay',(i%50)*5+'ms');el.append(dot)
+}});
+function updateBalance(){
+ all('.p2').forEach(el=>{
+  $('.dots',el).classList.toggle('equal',balanced);press(all('button',el),+balanced);
+  $('p',el).textContent=text(balanced?'equal':'single')
+ })
+}
+all('.balance').forEach(row=>all('button',row).forEach((btn,i)=>btn.onclick=()=>{balanced=!!i;updateBalance()}));
+const progress=$('.progress'),timeline=$('.journey'),head=$('header'),navLinks=all('.menuLinks a,.contactLink').map(a=>[a,$(a.hash)]);
+const topDome=$('.room-cap.in i'),bottomDome=$('.room-cap.out i');
+let waiting=false;
+function schedule(){if(!waiting){waiting=true;requestAnimationFrame(scrollFrame)}}
+function scrollFrame(){
+ waiting=false;
+ const h=Math.max(1,innerHeight),s=scrollY,limit=document.documentElement.scrollHeight-h;
+ checkCount();
+ const journey=timeline.getBoundingClientRect(),room=lab.getBoundingClientRect();
+ let n=0;
+ if(wide.matches)steps.forEach((el,i)=>{if(el.getBoundingClientRect().top<=.54*h)n=i});
+ const active=navLinks.filter(([,el])=>el.getBoundingClientRect().top<h*.41).pop();
+ if(manual===n||room.bottom<0||room.top>h)manual=null;
+ stage(manual??n);
+ head.classList.toggle('scrolled',s>12||menuLinks.classList.contains('show'));
+ progress.style.transform='scaleX('+clamp(s/Math.max(1,limit))+')';
+ timeline.style.setProperty('--read',clamp((h*.7-journey.top)/Math.max(1,journey.height)));
+ for(const [a] of navLinks)if(a===active?.[0])a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+ const enter=motion.matches?0:clamp((room.top/h-.38)/.62);
+ const leave=motion.matches?0:clamp((.7-room.bottom/h)/.7);
+ topDome.style.transform='scaleY('+enter+')';
+ bottomDome.style.transform='scaleY('+leave+')';
+}
+addEventListener('scroll',schedule,{passive:true});addEventListener('load',schedule);
+addEventListener('resize',()=>{manual=null;schedule()});
+motion.addEventListener('change',schedule);
+let message='',timer;
+function toast(key){
+ message=key;$('#toast').textContent=text(key);clearTimeout(timer);
+ timer=setTimeout(()=>{message='';$('#toast').textContent=''},3200)
+}
+all('.copy').forEach(btn=>btn.onclick=async()=>{
+ const address=btn.previousElementSibling;
+ try{await navigator.clipboard.writeText(address.textContent);toast('copied')}
+ catch{
+  const selection=getSelection(),range=document.createRange();range.selectNodeContents(address);selection.removeAllRanges();selection.addRange(range);
+  let done=false;try{done=document.execCommand('copy')}catch{}
+  if(done)selection.removeAllRanges();toast(done?'copied':'copyHelp')
+ }
+});
+const modal=$('dialog'),viewer=$('#viewer'),saveBtn=$('[data-pdf=save]',modal),picker=$('input',modal);
+let statusKey='',pdfUrl='',job=0,request;
+function setStatus(key){
+ statusKey=key;const p=$('p',viewer);p.hidden=!key;p.textContent=key?text(key):'';
+ saveBtn.hidden=!pdfUrl;$('.direct',modal).hidden=!pdfUrl;
+ if(pdfUrl)$('.direct',modal).href=pdfUrl;
+ picker.parentElement.hidden=!!pdfUrl||key==='wait'
+}
+function savePDF(){
+ const link=document.createElement('a');link.href=pdfUrl;link.download='fireguard1-iac2026.pdf';document.body.append(link);link.click();link.remove()
+}
+function showModal(){if(!modal.open)modal.showModal()}
+function preview(){
+ showModal();
+ if(navigator.pdfViewerEnabled===false){setStatus('unsupported');return}
+ setStatus('');
+ if($('iframe',viewer))return;
+ const frame=document.createElement('iframe');frame.title=text('pdf');frame.tabIndex=-1;frame.src=pdfUrl;
+ frame.onerror=()=>{frame.remove();setStatus('unsupported')};viewer.append(frame)
+}
+async function openPaper(action,file){
+ if(pdfUrl){action==='save'?savePDF():preview();return}
+ if(!file&&(location.protocol==='file:'||!CONFIG.fireguard.pdfAvailable)){
+  setStatus(location.protocol==='file:'?'local':'missing');showModal();return
+ }
+ const ticket=++job;
+ request?.abort();const ctrl=request=new AbortController();
+ const timeout=setTimeout(()=>ctrl.abort(),9000);
+ setStatus('wait');if(action==='view')showModal();
+ try{
+  if(!file){
+   const res=await fetch(CONFIG.fireguard.pdfPath,{signal:ctrl.signal,cache:'no-store'});
+   if(!res.ok)throw Error('missing');
+   file=await res.blob()
+  }
+  const start=await file.slice(0,1024).text(),end=await file.slice(-4096).text();
+  if(!start.includes('%PDF-')||!end.includes('%%EOF'))throw Error('invalid');
+  if(ticket!==job)return;
+  pdfUrl=URL.createObjectURL(new Blob([file],{type:'application/pdf'}));
+  if(action==='save')savePDF();else preview()
+ }catch(err){
+  if(ticket===job){setStatus(err.message==='invalid'?'invalid':'missing');showModal()}
+ }finally{clearTimeout(timeout)}
+}
+all('[data-pdf]').forEach(b=>b.onclick=()=>openPaper(b.dataset.pdf));
+picker.onchange=()=>{if(picker.files.length)openPaper('view',picker.files[0]);picker.value=''};
+$('.close').onclick=()=>modal.close();
+modal.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){e.preventDefault();modal.close()}
+},true);
+modal.addEventListener('close',()=>{job++;request?.abort();$('iframe',viewer)?.remove()});
+modal.onclick=e=>{
+ if(e.target!==modal)return;
+ const b=modal.getBoundingClientRect();
+ if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)modal.close()
+};
+setLanguage(0);
+scrollFrame();
+silk();
+grain();
+media();
+
+</script>
+</body>
+</html>
